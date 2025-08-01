@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فاطمة | معرض الأعمال</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
+ئ
+
+    <!-- الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
+
+    <!-- التنسيقات -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- مكتبة الأنميشن -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <!-- خلفية متحركة -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  </head>
+
+  <body>
+
+<!-- Bottom Navbar -->
+<div class="bottom-navbar">
+  <a href="#home" class="nav-icon" aria-label="Home"><i class="fa-solid fa-house"></i></a>
+  <a href="#about" class="nav-icon" aria-label="About"><i class="fa-solid fa-user"></i></a>
+  <a href="#skills" class="nav-icon" aria-label="Skills"><i class="fa-solid fa-brain"></i></a>
+  <a href="#projects" class="nav-icon" aria-label="Projects"><i class="fa-solid fa-code"></i></a>
+</div>
+
+<!-- أيقونات -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<!-- خلفية -->
+<div id="particles-js"></div>
+
+<div class="project-img" data-aos="zoom-in" data-aos-delay="1000">
+  <img class="project-screenshot" src="images/SkilMaster/SkilMasterintro-front.png" alt="صورة مشروع Skill Master" />
+</div>
+
+<section class="project-detail">
+  <div class="container">
+    <div class="project-info">
+      <h2 data-aos="fade-up">Skill Master – منصة لتعلم البرمجة</h2>
+
+      <p class="project-desc" data-aos="fade-right" data-aos-delay="100">
+        💻 منصة تعليمية تهدف لمساعدة المبتدئين في تعلم البرمجة من خلال دورات منظمة، وخيارات تصفية حسب اللغة، مع نموذج تسجيل بسيط. 
+        يمكن للزوار التسجيل باستخدام الاسم ورقم الجوال فقط، ومن ثم تصفح المسارات البرمجية المتاحة.
+      </p>
+
+      <p data-aos="fade-right" data-aos-delay="200">
+        📚 <strong>كتالوج الدورات:</strong> تصفح لغات برمجة متنوعة مع إمكانية التصفية لاختيار مسارك التعليمي.
+      </p>
+
+      <p data-aos="fade-up" data-aos-delay="300">
+        📆 <strong>تحديد تاريخ البدء:</strong> يمكن للمتعلم اختيار الدورة وتحديد تاريخ البدء المناسب له.
+      </p>
+
+      <p data-aos="fade-left" data-aos-delay="400">
+        ✅ <strong>تأكيد الانضمام:</strong> بعد اختيار الدورة، يتلقى المستخدم تأكيدًا بانضمامه للجلسة التعليمية.
+      </p>
+
+      <p data-aos="fade-left" data-aos-delay="450">
+        🧰 <strong>قسم الخدمات:</strong> يعرض الخدمات المقدمة في المنصة بوضوح، مثل الإرشاد والدعم والمهام التفاعلية.
+      </p>
+
+      <p data-aos="fade-left" data-aos-delay="500">
+        ❓ <strong>قسم الأسئلة الشائعة:</strong> يحتوي على إجابات لأكثر الأسئلة شيوعًا لتوضيح الأمور للمستخدمين الجدد.
+      </p>
+
+      <h4 data-aos="zoom-in" data-aos-delay="600">📅 مدة المشروع:</h4>
+      <p data-aos="fade-up" data-aos-delay="700">يوليو 2024 – أسبوع واحد</p>
+
+      <h4 data-aos="zoom-in" data-aos-delay="800">🛠 التقنيات المستخدمة:</h4>
+      <div class="tech-stack" data-aos="fade-up" data-aos-delay="900">
+        <span class="tag"><i class="fa-brands fa-html5"></i> HTML</span>
+        <span class="tag"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+        <span class="tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="main-image-wrapper">
+  <div class="image-container">
+    <img id="mainImage" src="images/SkilMaster/SkilMaster1.png" alt="الصورة الرئيسية" class="main-image" />
+  </div>
+</div>
+
+<div class="thumbnail-row">
+  <img src="images/SkilMaster/SkilMaster1.png" class="thumbnail active" onclick="switchImage(this)" alt="SkillMaster1">
+  <img src="images/SkilMaster/SkilMaster2.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster2">
+  <img src="images/SkilMaster/SkilMaster3.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster3">
+  <img src="images/SkilMaster/SkilMaster4.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster4">
+  <img src="images/SkilMaster/SkilMaster5.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster5">
+  <img src="images/SkilMaster/SkilMaster6.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster6">
+</div>
+
+<div class="explore-wrapper">
+  <a href="index-ar.html#projects" class="explore-btn-glow">
+    <span>استكشاف المزيد من المشاريع ←</span>
+  </a>
+</div>
+
+<!-- السكربتات -->
+<script src="script.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>

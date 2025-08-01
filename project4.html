@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فاطمة | معرض الأعمال</title>
+
+    <!-- الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
+    <!-- التنسيقات -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- مكتبة الأنميشن -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <!-- خلفية متحركة -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  </head>
+
+  <body>
+
+<!-- Bottom Navbar -->
+<div class="bottom-navbar">
+  <a href="#home" class="nav-icon" aria-label="Home"><i class="fa-solid fa-house"></i></a>
+  <a href="#about" class="nav-icon" aria-label="About"><i class="fa-solid fa-user"></i></a>
+  <a href="#skills" class="nav-icon" aria-label="Skills"><i class="fa-solid fa-brain"></i></a>
+  <a href="#projects" class="nav-icon" aria-label="Projects"><i class="fa-solid fa-code"></i></a>
+</div>
+
+<!-- أيقونات -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<div id="particles-js"></div>
+
+<div class="project-img ezmove-header-img" data-aos="zoom-in" data-aos-delay="1000">
+  <img class="project-screenshot" src="images/EZMOVE/1 (1).jpg" alt="صورة المشروع" />
+</div>
+
+<section class="project-detail">
+  <div class="container">
+    <div class="project-info">
+      <h2 data-aos="fade-up">EZ MOVE – تطبيق حجز عربات التنقل الذكية</h2>
+
+      <p class="project-desc" data-aos="fade-right" data-aos-delay="100">
+        🛺 حل ذكي للتنقل داخل جامعة الملك سعود، يتيح للطلاب حجز عربات جولف للتنقل داخل الحرم الجامعي.
+        يوفر تتبع لحظي، تأكيد فوري للحجوزات، وطلبات طوارئ، مما يجعل التنقل أكثر سرعة وسهولة.
+      </p>
+
+      <p data-aos="fade-right" data-aos-delay="200">
+        📍 <strong>تتبع مباشر:</strong> عرض موقع العربة على الخريطة وتتبع مسارها حتى الوصول.
+      </p>
+
+      <p data-aos="fade-up" data-aos-delay="300">
+        👤 <strong>ملف المستخدم:</strong> إمكانية تعديل البيانات، التحكم في الإشعارات، اختيار اللغة (عربي/إنجليزي)، وإدارة الرحلات.
+      </p>
+
+      <p data-aos="fade-left" data-aos-delay="400">
+        🚨 <strong>رحلة طوارئ:</strong> طلب عربة طوارئ بضغطة واحدة في الحالات الحرجة.
+      </p>
+
+      <p data-aos="fade-left" data-aos-delay="450">
+        📅 <strong>ربط مع جدول المواد:</strong> عرض جدول الطالب داخل التطبيق لتنسيق مواعيد الحجز.
+      </p>
+
+      <h4 data-aos="zoom-in" data-aos-delay="600">📅 مدة المشروع:</h4>
+      <p data-aos="fade-up" data-aos-delay="700">سبتمبر 2024 – ديسمبر 2024</p>
+
+      <h4 data-aos="zoom-in" data-aos-delay="800">🛠 التقنيات المستخدمة:</h4>
+      <div class="tech-stack" data-aos="fade-up" data-aos-delay="900">
+        <span class="tag"><i class="fa-brands fa-flutter"></i> Flutter</span>
+        <span class="tag"><i class="fa-brands fa-dart"></i> Dart</span>
+        <span class="tag"><i class="fa-solid fa-database"></i> Firebase</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="main-image-wrapper ezmove-style">
+  <div class="image-container">
+    <img id="mainImage" src="images/EZMOVE/1 (2).jpg" alt="صورة رئيسية" class="main-image" />
+  </div>
+</div>
+
+<div class="thumbnail-row">
+  <img src="images/EZMOVE/1 (2).jpg" class="thumbnail ezmove-thumb active" onclick="switchImage(this)" alt="EZMOVE1">
+  <img src="images/EZMOVE/1 (3).jpg" class="thumbnail ezmove-thumb" onclick="switchImage(this)" alt="EZMOVE2">
+  <img src="images/EZMOVE/1 (4).jpg" class="thumbnail ezmove-thumb" onclick="switchImage(this)" alt="EZMOVE3">
+  <img src="images/EZMOVE/1 (5).jpg" class="thumbnail ezmove-thumb" onclick="switchImage(this)" alt="EZMOVE4">
+  <img src="images/EZMOVE/1 (6).jpg" class="thumbnail ezmove-thumb" onclick="switchImage(this)" alt="EZMOVE5">
+  <img src="images/EZMOVE/1 (8).jpg" class="thumbnail ezmove-thumb" onclick="switchImage(this)" alt="EZMOVE6">
+  <img src="images/EZMOVE/1 (9).jpg" class="thumbnail ezmove-thumb" onclick="switchImage(this)" alt="EZMOVE7">
+</div>
+
+<div class="explore-wrapper">
+  <a href="index.html#projects" class="explore-btn-glow">
+    <span>استكشاف المزيد من المشاريع ←</span>
+  </a>
+</div>
+
+<!-- السكربت -->
+<script src="script.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فاطمة | معرض الأعمال</title>
+
+    <!-- الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
+    <!-- التنسيقات -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- مكتبة الأنميشن AOS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <!-- خلفية متحركة -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  </head>
+
+  <body>
+
+<!-- Bottom Navbar -->
+<div class="bottom-navbar">
+  <a href="#home" class="nav-icon" aria-label="Home"><i class="fa-solid fa-house"></i></a>
+  <a href="#about" class="nav-icon" aria-label="About"><i class="fa-solid fa-user"></i></a>
+  <a href="#skills" class="nav-icon" aria-label="Skills"><i class="fa-solid fa-brain"></i></a>
+  <a href="#projects" class="nav-icon" aria-label="Projects"><i class="fa-solid fa-code"></i></a>
+</div>
+
+    <!-- أيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <div id="particles-js"></div>
+
+    <div class="project-img" data-aos="zoom-in" data-aos-delay="1000">
+      <img class="project-screenshot" src="images/MoveHub/MoveHubintro-front.png" alt="صورة المشروع" />
+    </div>
+
+    <section class="project-detail">
+      <div class="container">
+        <div class="project-info">
+          <h2 data-aos="fade-up">منصة أفلام الأطفال KIDS MEDIA PLATFORM</h2>
+
+          <p class="project-desc" data-aos="fade-right" data-aos-delay="100">
+            🎬 منصة ديناميكية مخصصة لعرض الأفلام والمسلسلات المناسبة للأطفال. تتيح للمستخدمين تصفح العناوين، وقراءة القصص التفصيلية، والتعرّف على الشخصيات، والفئات العمرية المقترحة.
+            كما تدعم تفاعل أولياء الأمور من خلال الإعجاب/عدم الإعجاب والمشاركة في التعليقات.
+          </p>
+
+          <p data-aos="fade-right" data-aos-delay="200">
+            👨‍👩‍👧‍👦 <strong>تقييمات الوالدين:</strong> يمكن للآباء تسجيل الدخول وتقييم المحتوى باستخدام زر "إعجاب / عدم إعجاب".
+          </p>
+
+          <p data-aos="fade-up" data-aos-delay="300">
+            💬 <strong>تعليقات مباشرة:</strong> يتم تحديث التعليقات في الوقت الحقيقي باستخدام Ajax بدون إعادة تحميل الصفحة.
+          </p>
+
+          <p data-aos="fade-left" data-aos-delay="400">
+            📄 <strong>صفحات تفصيلية:</strong> كل فيلم أو مسلسل له صفحة خاصة تتضمن القصة، الشخصيات، المدة الزمنية، والفئة العمرية.
+          </p>
+
+          <p data-aos="fade-left" data-aos-delay="450">
+            📱 <strong>تصميم متجاوب:</strong> يعمل بسلاسة على جميع الأجهزة – الجوال، التابلت، والكمبيوتر.
+          </p>
+
+          <h4 data-aos="zoom-in" data-aos-delay="600">📅 مدة المشروع:</h4>
+          <p data-aos="fade-up" data-aos-delay="700">25 نوفمبر 2024 – 2 ديسمبر 2024</p>
+
+          <h4 data-aos="zoom-in" data-aos-delay="800">🛠 التقنيات المستخدمة:</h4>
+          <div class="tech-stack" data-aos="fade-up" data-aos-delay="900">
+            <span class="tag"><i class="fa-brands fa-html5"></i> HTML5</span>
+            <span class="tag"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+            <span class="tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="tag"><i class="fa-brands fa-php"></i> PHP</span>
+            <span class="tag"><i class="fa-solid fa-database"></i> MySQL</span>
+            <span class="tag"><i class="fa-solid fa-bolt"></i> Ajax</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="main-image-wrapper">
+      <div class="image-container">
+        <img id="mainImage" src="images/Top1/Top11.png" alt="Main Image" class="main-image" />
+      </div>
+    </div>
+
+    <div class="thumbnail-row">
+      <img src="images/MoveHub/MoveHub1.png" class="thumbnail active" onclick="switchImage(this)" alt="MoveHub1">
+      <img src="images/MoveHub/MoveHub22.png" class="thumbnail" onclick="switchImage(this)" alt="MoveHub2">
+      <img src="images/MoveHub/MoveHub3.png" class="thumbnail" onclick="switchImage(this)" alt="MoveHub3">
+      <img src="images/MoveHub/MoveHub4.png" class="thumbnail" onclick="switchImage(this)" alt="MoveHub4">
+      <img src="images/MoveHub/MoveHub5.png" class="thumbnail" onclick="switchImage(this)" alt="MoveHub5">
+    </div>
+
+    <div class="explore-wrapper">
+      <a href="index.html#projects" class="explore-btn-glow">
+        <span>استكشاف المزيد من المشاريع ←</span>
+      </a>
+    </div>
+
+    <!-- سكربت -->
+    <script src="script.js"></script>
+    <script>AOS.init();</script>
+
+  </body>
+</html>

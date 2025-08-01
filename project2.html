@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فاطمة | معرض الأعمال</title>
+
+    <!-- الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
+    <!-- تنسيقات -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- مكتبة الأنميشن AOS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <!-- خلفية متحركة -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  </head>
+
+  <body>
+
+<!-- Bottom Navbar -->
+<div class="bottom-navbar">
+  <a href="#home" class="nav-icon" aria-label="Home"><i class="fa-solid fa-house"></i></a>
+  <a href="#about" class="nav-icon" aria-label="About"><i class="fa-solid fa-user"></i></a>
+  <a href="#skills" class="nav-icon" aria-label="Skills"><i class="fa-solid fa-brain"></i></a>
+  <a href="#projects" class="nav-icon" aria-label="Projects"><i class="fa-solid fa-code"></i></a>
+</div>
+
+    <!-- أيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <div id="particles-js"></div>
+
+    <div class="project-img" data-aos="zoom-in" data-aos-delay="1000">
+      <img class="project-screenshot" src="images/Top1/Top1intro-front.png" alt="صورة المشروع" />
+    </div>
+
+    <section class="project-detail">
+      <div class="container">
+        <div class="project-info">
+          <h2 data-aos="fade-up">منصة التجارة الإلكترونية TOP1sale</h2>
+
+          <p class="project-desc" data-aos="fade-right" data-aos-delay="100">
+            🛒 قمت بتطوير واجهة أمامية متجاوبة لمنصة التجارة الإلكترونية TOP1sale خلال فترة تدريبي في شركة ARMS لتقنية المعلومات.
+            تم بناء التصميم بناءً على نموذج من Figma، وشاركت في تحويله إلى واجهة تفاعلية حقيقية تحتوي على لوحة تحكم فورية.
+          </p>
+
+          <p data-aos="fade-right" data-aos-delay="200">
+            💼 ركزت في دوري على تنفيذ الواجهة الأمامية، وإضافة مكونات UI ديناميكية داخل لوحة التحكم، والتحقق من وظائف الأزرار مثل إنشاء المنتجات وتعديلها وحذفها.
+          </p>
+
+          <p data-aos="fade-up" data-aos-delay="300">
+            🧪 <strong>الاختبار والتحقق:</strong>
+            <ul>
+              <li>إنشاء حالات اختبار متعددة للتحقق من وظائف النظام</li>
+              <li>مراجعة سلوك الأزرار ونماذج الإدخال</li>
+              <li>التحقق من تطابق التنفيذ مع تصميم Figma</li>
+            </ul>
+          </p>
+
+          <p data-aos="fade-left" data-aos-delay="400">
+            🎨 <strong>أبرز عناصر الواجهة:</strong>
+            <ul>
+              <li>تصميم متجاوب بالكامل باستخدام HTML، CSS، وJavaScript</li>
+              <li>أقسام لوحة التحكم: المنتجات، الطلبات، الفواتير</li>
+              <li>واجهة تفاعلية لإدارة المنتجات بشكل مباشر</li>
+            </ul>
+          </p>
+
+          <h4 data-aos="zoom-in" data-aos-delay="600">📅 مدة المشروع:</h4>
+          <p data-aos="fade-up" data-aos-delay="700">يونيو 2025 – يوليو 2025</p>
+
+          <h4 data-aos="zoom-in" data-aos-delay="800">🛠 التقنيات المستخدمة:</h4>
+          <div class="tech-stack" data-aos="fade-up" data-aos-delay="900">
+            <span class="tag"><i class="fa-brands fa-html5"></i> HTML5</span>
+            <span class="tag"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+            <span class="tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="tag"><i class="fa-brands fa-php"></i> PHP</span>
+            <span class="tag"><i class="fa-solid fa-database"></i> MySQL</span>
+            <span class="tag"><i class="fa-brands fa-laravel"></i> Laravel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="main-image-wrapper">
+      <div class="image-container">
+        <img id="mainImage" src="images/Top1/Top11.png" alt="Main Image" class="main-image" />
+      </div>
+    </div>
+
+    <div class="thumbnail-row">
+      <img src="images/Top1/Top12.png" class="thumbnail active" onclick="switchImage(this)" alt="Top12">
+      <img src="images/Top1/Top13.png" class="thumbnail" onclick="switchImage(this)" alt="Top13">
+      <img src="images/Top1/Top4.png" class="thumbnail" onclick="switchImage(this)" alt="Top14">
+      <img src="images/Top1/Top16.png" class="thumbnail" onclick="switchImage(this)" alt="Top15">
+      <img src="images/Top1/Top17.png" class="thumbnail" onclick="switchImage(this)" alt="Top16">
+    </div>
+
+    <div class="explore-wrapper">
+      <a href="index.html#projects" class="explore-btn-glow">
+        <span>استكشاف المزيد من المشاريع ←</span>
+      </a>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+    <script>AOS.init();</script>
+  </body>
+</html>
