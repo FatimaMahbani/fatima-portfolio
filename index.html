@@ -1,69 +1,80 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html >
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>فاطمة | بورتفوليو</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <title data-key="meta_title">فاطمة | بورتفوليو</title>
+    <meta name="description" content="بورتفوليو فاطمة المهباني — مطورة نظم ومواقع ويب (Full-Stack) تبني تجارب رقمية راقية باستخدام Laravel, JavaScript, MySQL, Flutter." />
+    <meta name="theme-color" content="#0b0b12" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap (اختياري) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 
     <!-- Styles -->
     <link rel="stylesheet" href="style.css" />
 
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-
-
     <!-- Particles.js -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- AOS -->
+     <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   </head>
 
   <body>
     <!-- خلفية متحركة -->
-    <div id="particles-js"></div>
+    <div id="particles-js" aria-hidden="true"></div>
 
-    <a href="https://drive.google.com/file/d/1mGpP75nB1rapZQPC9rNWzk7o6xnHngF8/view?usp=sharing" target="_blank" rel="noopener" class="cv-btn">تحميل CV</a>
-  <!-- زر تغيير اللغة -->
-<a href="index-en.html" class="lang-switch">
-  English <i class="fas fa-globe"></i>
-</a>
+    <!-- زر CV (نصه من الترجمة) -->
+    <a href="https://1drv.ms/b/c/743784c445f5e6d7/EQShc8WzEAJAuhvG1EmUi2kBdFOXXsbP3QcANw3gc4dsbA?e=iv5ESq"
+       target="_blank" rel="noopener"
+       class="cv-btn" data-key="cv_btn">تحميل CV</a>
 
-    <!--Hero-->
+    <!-- زر تبديل اللغة (يتم ملؤه من JSON) -->
+    <button class="lang-switch" id="langBtn" type="button">English</button>
+
+    <!-- ===== Hero ===== -->
     <section id="home" class="hero">
-      <div class="hero-container">
-        <h1>Fatima Abdullah Al-Mhbani</h1>
+      <div class="hero-card hero-card--neon">
+        <!-- حواف متوهجة -->
+        <span class="glow-border" aria-hidden="true"></span>
+        <!-- Orbs -->
+        <span class="orb orb-1" aria-hidden="true"></span>
+        <span class="orb orb-2" aria-hidden="true"></span>
+
+        <header class="hero-head">
+          <span class="badge-pill" data-key="hero_role">Full-Stack Developer</span>
+        </header>
+
+        <h1 class="name name--elegant" data-key="hero_name">فاطمة عبدالله المهباني</h1>
+
         <div class="typing-animation">
           <span id="quote2"></span>
         </div>
-        <p class="subtitle fade-in" style="direction: rtl; text-align: right;">
-  لا أرى الكود كأوامر تُحفظ، بل كلغة للتعبير، والإبداع، وصناعة الأثر.<br />
-  أعتبر البرمجة وسيلة لتحويل الأفكار إلى حلول واقعية تخدم الناس وتسهّل حياتهم.<br />
-  شغفي بالتطوير ينبع من رغبتي في صنع شيء يُستخدم، ويُفيد، ويُلهم  بحلول تقنية أنيقة وفعّالة.
-</p>
 
+        <p class="hero-desc" data-key="hero_desc">
+          <!-- سيتم استبدال النص من JSON -->
+        </p>
+
+        <div class="hero-actions">
+          <a href="mailto:fatim2bdullah@gmail.com" class="btn-neo btn-neo--primary" data-key="hero_contact">تواصلي معي</a>
+          <a href="#projects" class="btn-neo btn-neo--ghost" data-key="hero_projects">مشاريعي</a>
+        </div>
       </div>
-          <a href="mailto:you@example.com" class="btn-glow email-btn">
-      <i class="fas fa-envelope"></i> 
-    </a>
     </section>
 
-    <!--About-->
+    <!-- ===== About ===== -->
     <section id="about" class="about-section">
-      <div class="about-content">
+      <div class="about-content container">
         <div class="about-text" data-aos="fade-right">
-          <h2>مرحباً , أنا<br /><span>المبرمجة فاطمة عبدالله المهبانى</span></h2>
-          <p>
-            مطورة Full Stack Developer ، أمتلك خبرة عملية في تطوير تطبيقات الويب والجوال باستخدام Laravel، JavaScript، MySQL وFlutter.
-            <br /><br />
-            أنهيت تدريب مكثف في <span class="highlight">شركة ARMS لتقنية المعلومات</span> حيث شاركت في مشاريع حقيقية شملت تطوير الواجهة الخلفية، تحسين قواعد البيانات، تكامل الـ APIs، وتصميم الواجهات المتجاوبة.
-            <br /><br />
-            كما عملت مع <span class="highlight">الاتحاد السعودي للرياضات الذهنية</span> على تطوير نظام متكامل لإدارة البطولات باستخدام Laravel وFilamentPHP، يشمل تسجيل ذكي، تكوين الفرق، والتحقق عبر QR.
-            <br /><br />
-            أتميز ببناء أنظمة قابلة للتوسعة وواجهات مستخدم سهلة الاستخدام، مع تركيز على المعمارية النظيفة والأداء العالي.
-            أحب العمل في بيئات جماعية وسريعة، وأسعى لتقديم حلول رقمية ذات تأثير فعّال.
-            <br /><br />
-            دعنا نبني شيئًا رائعًا معًا! <a href="#contact">تواصل معي!</a>
+          <h2 data-key="about_title">مرحباً، أنا فاطمة عبدالله المهباني</h2>
+      <div class="about-body" data-key="about_paragraphs"></div>
           </p>
         </div>
 
@@ -75,11 +86,11 @@
       </div>
     </section>
 
-    <!--Skills-->
-    <section class="tech-section">
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="tech-section">
       <div class="container">
-        <h2>التقنيات</h2>
-        <p>هذه بعض التقنيات واللغات والأطر والأدوات التي عملت بها</p>
+        <h2 data-key="skills_title">التقنيات</h2>
+        <p data-key="skills_desc">هذه بعض التقنيات واللغات والأطر والأدوات التي عملت بها</p>
 
         <div class="row g-4 justify-content-center">
           <!-- Languages -->
@@ -109,168 +120,217 @@
       </div>
     </section>
 
-    <!--Projects-->
-    <section id="projects" class="projects-section">
-      <div class="container">
-        <h2 class="section-title">أحدث <span class="highlight">مشاريعي</span></h2>
-        <div class="projects-grid">
 
-          <a href="project1.html" class="project-card">
-  <span class="emoji">🧠</span>
-  <h3 >الاتحاد السعودي للرياضات الذهنية (SMSF)</h3>
-  <p>نظام بطولات ذكي للاتحاد السعودي للرياضات الذهنية يتضمن تكوين تلقائي للفرق ولوحة تحكم إدارية.</p>
-</a>
+<!-- ===== Projects ===== -->
+<section id="projects" class="projects-section">
+  <div class="container">
+    <h2 class="section-title"><span data-key="projects_title">أحدث مشاريعي</span></h2>
 
-<a href="project2.html" class="project-card">
-  <span class="emoji">🛒</span>
-  <h3 style="direction: ltr; text-align: left;">Top1sale</h3>
-  <p>منصة تجارة إلكترونية متكاملة تشمل إدارة المنتجات، تحليلات مباشرة، وربط بوابات الدفع.</p>
-</a>
+    <div class="projects-grid">
 
-<a href="project3.html" class="project-card">
-  <span class="emoji">📋</span>
-  <h3 style="direction: ltr; text-align: left;">Kids Media Platform</h3>
-  <p>منصة عائلية لاستعراض محتوى الأطفال، مشاهدة التفاصيل، والتفاعل مع تعليقات وتقييمات الوالدين في الوقت الفعلي.</p>
-</a>
+      <!-- ITO -->
+<article class="project-card">
+  <span class="emoji">💼</span>
+  <h3 data-key="proj6_title">ITO – Corporate Website & Brand</h3>
+  <p data-key="proj6_desc">
+    تطوير موقع الشركة الرسمي وهوية بصرية متكاملة باستخدام Laravel وBlade،
+    مع تصميم الشعار والألوان والطباعة وإطلاق الموقع على الاستضافة الحيّة.
+  </p>
 
-<a href="project4.html" class="project-card">
-  <span class="emoji">🛺</span>
-  <h3 style="direction: ltr; text-align: left;">EZ MOVE – Golf Cart Booking</h3>
-  <p>تطبيق ذكي داخل الجامعة لحجز عربات الجولف، تتبع الرحلات مباشرة، وطلب استجابة طارئة — مبني باستخدام Flutter وFirebase.</p>
-</a>
+  <div class="project-actions">
+    <a href="project6.html" class="details-btn" data-key="proj_cta_details">تفاصيل المشروع</a>
+    <a href="https://ito-ksa.com" target="_blank" rel="noopener" class="visit-btn" data-key="proj_cta_visit">زيارة الموقع</a>
+  </div>
+</article>
 
-<a href="project5.html" class="project-card">
-  <span class="emoji">💡</span>
-  <h3 style="direction: ltr; text-align: left;">Skill Master – Coding Learning Platform</h3>
-  <p>منصة تفاعلية لتصفح دورات البرمجة، الفلترة حسب اللغة، اختيار تاريخ البداية، وإرسال استفسارات — مبنية بالكامل باستخدام HTML وCSS وJavaScript.</p>
-</a>
+      <!-- الاتحاد السعودي للرياضات الذهنية (SMSF) -->
+      <article class="project-card">
+        <span class="emoji">🧠</span>
+        <h3 data-key="proj1_title">الاتحاد السعودي للرياضات الذهنية (SMSF)</h3>
+        <p data-key="proj1_desc">نظام بطولات ذكي…</p>
 
-
+        <div class="project-actions">
+          <a href="project1.html" class="details-btn" data-key="proj_cta_details">تفاصيل المشروع</a>
+          <a href="#" target="_blank" rel="noopener" class="visit-btn hidden" data-key="proj_cta_visit">زيارة الموقع</a>
         </div>
-      </div>
-    </section>
+      </article>
 
-<section id="certificates" class="certificates-section">
-  <div class="container main-image-wrapper">
-    <h2 class="section-title">📚 رحلتي في التعلم</h2>
-    <div class="certificates-wrapper">
-      <ul class="cert-list">
-        <li class="active" onclick="showCert('cert1')">AI Fundamentals – IBM</li>
-        <li onclick="showCert('cert2')">Laravel & PHP – Udemy</li>
-        <li onclick="showCert('cert3')">Security Fundamentals+</li>
-        <li onclick="showCert('cert4')">تحليل البيانات - STC</li>
-        <li onclick="showCert('cert5')">هاكثون تميز</li>
-        <li onclick="showCert('cert6')">هاكثون جامعة الملك سعود</li>
-      </ul>
+      <!-- Top1sale -->
+      <article class="project-card">
+        <span class="emoji">🛒</span>
+        <h3 data-key="proj2_title">Top1sale</h3>
+        <p data-key="proj2_desc">منصة تجارة إلكترونية متكاملة…</p>
 
-      <div class="cert-content">
-        <div id="cert1" class="cert-box active">
-          <h3>AI Fundamentals with Capstone</h3>
-          <p>دورة تمهيدية لفهم أساسيات الذكاء الاصطناعي، تشمل مشروع تخرّج، مقدمة من IBM عبر منصة SkillsBuild.</p>
-          <img src="images/certificates/artificial-intelligence-fundamentals-with-capstone-.png" alt="AI Certificate from IBM" />
+        <div class="project-actions">
+          <a href="project2.html" class="details-btn" data-key="proj_cta_details">تفاصيل المشروع</a>
         </div>
+      </article>
 
-        <div id="cert2" class="cert-box">
-          <h3>Master Laravel 12 & PHP</h3>
-          <p>دورة متقدمة عبر Udemy لتعلّم تطوير الويب باستخدام Laravel 12 وPHP، تشمل 30.5 ساعة من التدريب العملي.</p>
-          <img src="images/certificates/Udemy.jpg" alt="Laravel Certificate from Udemy" />
-        </div>
+      <!-- Kids Media Platform -->
+      <article class="project-card">
+        <span class="emoji">📋</span>
+        <h3 data-key="proj3_title">Kids Media Platform</h3>
+        <p data-key="proj3_desc">منصة عائلية لاستعراض محتوى الأطفال…</p>
 
-        <div id="cert3" class="cert-box">
-          <h3>+Security Fundamentals</h3>
-          <p>شهادة حضور لفعالية تعريفية بأهم مفاهيم الأمن السيبراني، مقدمة من جامعة الطائف.</p>
-          <img src="images/certificates/Security.png" alt="Security+ Certificate" />
+        <div class="project-actions">
+          <a href="project3.html" class="details-btn" data-key="proj_cta_details">تفاصيل المشروع</a>
         </div>
+      </article>
 
-        <div id="cert4" class="cert-box">
-          <h3>تحليل البيانات – STC</h3>
-          <p>تدريب مكثف في مجال تحليل البيانات مع تطبيقات عملية على أدوات Excel وPower BI في شركة STC.</p>
-          <img src="images/certificates/Stc.png" alt="STC Data Analysis Certificate" />
-        </div>
+      <!-- EZ MOVE -->
+      <article class="project-card">
+        <span class="emoji">🛺</span>
+        <h3 data-key="proj4_title">EZ MOVE – Golf Cart Booking</h3>
+        <p data-key="proj4_desc">تطبيق ذكي داخل الجامعة لحجز عربات الجولف…</p>
 
-        <div id="cert5" class="cert-box">
-          <h3>هاكثون تميز</h3>
-          <p>مشاركة مميزة في هاكثون "تميز" لتعزيز مهارات الحلول الرقمية والابتكار في تطوير المشاريع.</p>
-          <img src="images/certificates/Tameez.png" alt="Hackathon Tamayoz Certificate" />
+        <div class="project-actions">
+          <a href="project4.html" class="details-btn" data-key="proj_cta_details">تفاصيل المشروع</a>
         </div>
+      </article>
 
-        <div id="cert6" class="cert-box">
-          <h3>هاكثون جامعة الملك سعود</h3>
-          <p>مشاركة فعالة ضمن فرق برمجية في هاكثون تقني بجامعة الملك سعود لإيجاد حلول مبتكرة لمشاكل واقعية.</p>
-          <img src="images/certificates/KSU.png" alt="KSU Hackathon Certificate" />
+      <!-- Skill Master -->
+      <article class="project-card">
+        <span class="emoji">💡</span>
+        <h3 data-key="proj5_title">Skill Master – Coding Learning Platform</h3>
+        <p data-key="proj5_desc">منصة تفاعلية لتصفح دورات البرمجة…</p>
+
+        <div class="project-actions">
+          <a href="project5.html" class="details-btn" data-key="proj_cta_details">تفاصيل المشروع</a>
         </div>
-      </div>
+      </article>
+
     </div>
   </div>
 </section>
 
 
 
+<!-- ===== Certificates Section ===== -->
+<section id="certificates" class="certificates-section">
+  <div class="container main-image-wrapper">
 
-<section id="contact" class="contact-section">
-  <h2>تواصل معي</h2>
-<p>
-  أنا مهتمة دائمًا بخوض تجارب جديدة وتوسيع شبكة علاقاتي المهنية.<br />
-  سواءً كانت لديك فكرة ملهمة أو فرصة مميزة  سأكون سعيدة بالاستماع إليك.
-</p>
+    <h2 class="section-title" data-key="certs_title">📚 رحلتي في التعلم</h2>
+    <p class="section-sub" data-key="certs_hint">من هنا تبدأ الرحلة... اختر شهادة لتكتشف تفاصيلها</p>
 
+    <div class="certificates-wrapper">
+      <!-- Tabs -->
+      <ul class="cert-list">
+        <li class="active" onclick="showCert('cert1')" data-key="cert1_tab">AI Fundamentals – IBM</li>
+        <li onclick="showCert('cert7')" data-key="cert7_tab">Microsoft Azure – Elevate</li>
+        <li onclick="showCert('cert2')" data-key="cert2_tab">Laravel & PHP – Udemy</li>
+        <li onclick="showCert('cert3')" data-key="cert3_tab">Security Fundamentals+</li>
+        <li onclick="showCert('cert4')" data-key="cert4_tab">تحليل البيانات - STC</li>
+        <li onclick="showCert('cert5')" data-key="cert5_tab">هاكثون تميز</li>
+        <li onclick="showCert('cert6')" data-key="cert6_tab">هاكثون جامعة الملك سعود</li>
+      </ul>
 
-  <div class="contact-buttons">
-<a href="https://wa.me/966507131643" target="_blank" rel="noopener" class="btn-glow whatsapp-btn">
-      <i class="fab fa-whatsapp"></i> قل مرحبًا 👋
-    </a>
-    <a href="mailto:fatim2bdullah@gmail.com" class="btn-glow email-btn">
-      <i class="fas fa-envelope"></i> البريد الإلكتروني
-    </a>
-  </div>
+      <!-- Content -->
+      <div class="cert-content">
 
-  <div class="social-icons">
-<a href="https://www.linkedin.com/in/fatimabdullah" target="_blank" rel="noopener" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+        <div id="cert1" class="cert-box active">
+          <h3 data-key="cert1_title">AI Fundamentals with Capstone</h3>
+          <p data-key="cert1_desc">وصف الشهادة…</p>
+          <img src="images/certificates/artificial-intelligence-fundamentals-with-capstone.png"
+               alt="AI Certificate from IBM" />
+        </div>
+
+        <div id="cert2" class="cert-box">
+          <h3 data-key="cert2_title">Master Laravel 12 & PHP</h3>
+          <p data-key="cert2_desc">وصف الشهادة…</p>
+          <img src="images/certificates/Udemy.jpg"
+               alt="Laravel Certificate from Udemy" />
+        </div>
+
+        <div id="cert3" class="cert-box">
+          <h3 data-key="cert3_title">+Security Fundamentals</h3>
+          <p data-key="cert3_desc">وصف الشهادة…</p>
+          <img src="images/certificates/Security.png"
+               alt="Security+ Certificate" />
+        </div>
+
+        <div id="cert4" class="cert-box">
+          <h3 data-key="cert4_title">تحليل البيانات – STC</h3>
+          <p data-key="cert4_desc">وصف الشهادة…</p>
+          <img src="images/certificates/Stc.png"
+               alt="STC Data Analysis Certificate" />
+        </div>
+
+        <div id="cert5" class="cert-box">
+          <h3 data-key="cert5_title">هاكثون تميز</h3>
+          <p data-key="cert5_desc">وصف الشهادة…</p>
+          <img src="images/certificates/Tameez.png"
+               alt="Hackathon Tamayoz Certificate" />
+        </div>
+
+        <div id="cert6" class="cert-box">
+          <h3 data-key="cert6_title">هاكثون جامعة الملك سعود</h3>
+          <p data-key="cert6_desc">وصف الشهادة…</p>
+          <img src="images/certificates/KSU.png"
+               alt="KSU Hackathon Certificate" />
+        </div>
+
+        <div id="cert7" class="cert-box">
+          <h3 data-key="cert7_title">Microsoft Azure Fundamentals – Women Empowerment in AI</h3>
+          <p data-key="cert7_desc">وصف الشهادة…</p>
+          <img src="images/certificates/CertificateELEVNTE.png"
+               alt="Microsoft Azure Fundamentals Certificate" />
+        </div>
+
+      </div>
+    </div>
   </div>
 </section>
 
-<footer class="footer">
-  <p>© 2025 Fatima AlMhbani All rights reserved.</p>
-</footer>
 
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="contact-section">
+      <h2 data-key="contact_title">تواصل معي</h2>
+      <p data-key="contact_desc">
+        <!-- سيملأ من JSON -->
+      </p>
 
+      <div class="contact-buttons">
+        <a href="https://wa.me/966507131643" target="_blank" rel="noopener" class="btn-glow whatsapp-btn" data-key="contact_whatsapp">قل مرحبًا 👋</a>
+        <a href="mailto:fatim2bdullah@gmail.com" class="btn-glow email-btn" data-key="contact_email">البريد الإلكتروني</a>
+      </div>
 
-<!-- Bottom Navbar -->
-<div class="bottom-navbar">
-  <a href="#home" class="nav-icon" aria-label="Home"><i class="fa-solid fa-house"></i></a>
-  <a href="#about" class="nav-icon" aria-label="About"><i class="fa-solid fa-user"></i></a>
-  <a href="#skills" class="nav-icon" aria-label="Skills"><i class="fa-solid fa-brain"></i></a>
-  <a href="#projects" class="nav-icon" aria-label="Projects"><i class="fa-solid fa-code"></i></a>
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/fatimabdullah" target="_blank" rel="noopener" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </section>
 
-</div>
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <p data-key="footer_text">© 2025 Fatima AlMhbani All rights reserved.</p>
+    </footer>
 
-<!-- Font Awesome -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Bottom Navbar -->
+    <nav class="bottom-navbar" aria-label="Quick navigation">
+      <a href="#home" class="nav-icon" aria-label="Home"><i class="fa-solid fa-house"></i></a>
+      <a href="#about" class="nav-icon" aria-label="About"><i class="fa-solid fa-user"></i></a>
+      <a href="#skills" class="nav-icon" aria-label="Skills"><i class="fa-solid fa-brain"></i></a>
+      <a href="#projects" class="nav-icon" aria-label="Projects"><i class="fa-solid fa-code"></i></a>
+    </nav>
 
-<!-- Scripts -->
-<script src="script.js"></script>
-<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-<script>AOS.init();</script>
-<script>
-  function showCert(id) {
-    // إخفاء الكل
-    document.querySelectorAll('.cert-box').forEach(div => div.classList.remove('active'));
-    document.querySelectorAll('.cert-list li').forEach(li => li.classList.remove('active'));
+    <!-- Font Awesome -->
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
-    // إظهار المختار
-    document.getElementById(id).classList.add('active');
-    document.querySelector(`[onclick="showCert('${id}')"]`).classList.add('active');
-  }
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
+    <script src="script.js" defer></script>
 
-  // عرض أول شهادة تلقائيًا عند تحميل الصفحة
-  window.addEventListener('DOMContentLoaded', () => {
-    showCert('cert1');
-  });
-</script>
-
-
-
-
-</body>
+    <script>
+      // تهيئة AOS بعد تحميل السكربت
+      window.addEventListener("load", () => { if (window.AOS) AOS.init(); });
+      // تبويب الشهادات (كما لديك)
+      function showCert(id) {
+        document.querySelectorAll('.cert-box').forEach(div => div.classList.remove('active'));
+        document.querySelectorAll('.cert-list li').forEach(li => li.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+        document.querySelector(`[onclick="showCert('${id}')"]`).classList.add('active');
+      }
+      window.addEventListener('DOMContentLoaded', () => { showCert('cert1'); });
+    </script>
+  </body>
 </html>

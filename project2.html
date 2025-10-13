@@ -3,107 +3,162 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>فاطمة | معرض الأعمال</title>
+    <title data-key="smsf.page.title">Saudi Mind Sports Federation</title>
 
-    <!-- الخط -->
     <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
-    <!-- تنسيقات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="style.css" />
-    <!-- مكتبة الأنميشن AOS -->
+
     <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-    <!-- خلفية متحركة -->
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
   </head>
 
   <body>
+    <nav class="bottom-navbar" aria-label="التنقل السفلي">
+      <a href="index.html#home" class="nav-icon" aria-label="الرئيسية"><i class="fa-solid fa-house"></i></a>
+      <a href="index.html#about" class="nav-icon" aria-label="عني"><i class="fa-solid fa-user"></i></a>
+      <a href="index.html#skills" class="nav-icon" aria-label="المهارات"><i class="fa-solid fa-brain"></i></a>
+      <a href="index.html#projects" class="nav-icon" aria-label="المشاريع"><i class="fa-solid fa-code"></i></a>
+    </nav>
 
-<!-- Bottom Navbar -->
-<div class="bottom-navbar">
-  <a href="#home" class="nav-icon" aria-label="Home"><i class="fa-solid fa-house"></i></a>
-  <a href="#about" class="nav-icon" aria-label="About"><i class="fa-solid fa-user"></i></a>
-  <a href="#skills" class="nav-icon" aria-label="Skills"><i class="fa-solid fa-brain"></i></a>
-  <a href="#projects" class="nav-icon" aria-label="Projects"><i class="fa-solid fa-code"></i></a>
-</div>
+    <button class="lang-switch" id="langBtn" type="button">English</button>
+    <div id="particles-js" aria-hidden="true"></div>
 
-    <!-- أيقونات -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <div id="particles-js"></div>
+    <section class="case-hero" data-aos="fade-up">
+      <div class="case-meta" role="list">
+        <span role="listitem" data-i18n="top1.meta.org">تدريب عملي – ARMS</span>
+        <span role="listitem" data-i18n="top1.meta.duration">يونيو – يوليو 2025</span>
+        <span role="listitem" data-i18n="top1.meta.stack">Frontend • لوحة تحكم</span>
+      </div>
 
-    <div class="project-img" data-aos="zoom-in" data-aos-delay="1000">
-      <img class="project-screenshot" src="images/Top1/Top1intro-front.png" alt="صورة المشروع" />
-    </div>
+      <h2 class="case-title" data-i18n="top1.title">منصة التجارة الإلكترونية <span dir="ltr">TOP1sale</span></h2>
+      <p class="case-subtitle" data-i18n="top1.subtitle">تحويل تصميم Figma إلى واجهة تفاعلية مع عناصر CRUD داخل لوحة التحكم.</p>
 
-    <section class="project-detail">
-      <div class="container">
-        <div class="project-info">
-          <h2 data-aos="fade-up">منصة التجارة الإلكترونية TOP1sale</h2>
+      <div class="case-grid">
+        <div class="case-col">
+          <h3 data-i18n="top1.roles.title">الدور والمسؤوليات</h3>
+          <ul class="case-list" data-i18n-list="top1.roles.items"></ul>
 
-          <p class="project-desc" data-aos="fade-right" data-aos-delay="100">
-            🛒 قمت بتطوير واجهة أمامية متجاوبة لمنصة التجارة الإلكترونية TOP1sale خلال فترة تدريبي في شركة ARMS لتقنية المعلومات.
-            تم بناء التصميم بناءً على نموذج من Figma، وشاركت في تحويله إلى واجهة تفاعلية حقيقية تحتوي على لوحة تحكم فورية.
-          </p>
+          <h3 data-i18n="top1.testing.title">الاختبار والتحقق</h3>
+          <ul class="case-list" data-i18n-list="top1.testing.items"></ul>
 
-          <p data-aos="fade-right" data-aos-delay="200">
-            💼 ركزت في دوري على تنفيذ الواجهة الأمامية، وإضافة مكونات UI ديناميكية داخل لوحة التحكم، والتحقق من وظائف الأزرار مثل إنشاء المنتجات وتعديلها وحذفها.
-          </p>
+          <h3 data-i18n="top1.panel.title">محتوى لوحة التحكم</h3>
+          <ul class="case-list" data-i18n-list="top1.panel.items"></ul>
 
-          <p data-aos="fade-up" data-aos-delay="300">
-            🧪 <strong>الاختبار والتحقق:</strong>
-            <ul>
-              <li>إنشاء حالات اختبار متعددة للتحقق من وظائف النظام</li>
-              <li>مراجعة سلوك الأزرار ونماذج الإدخال</li>
-              <li>التحقق من تطابق التنفيذ مع تصميم Figma</li>
-            </ul>
-          </p>
+          <ul class="chip-list" data-key-chips="smsf.cta.tags">
+            <li>Laravel 11</li>
+            <li>Blade</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
 
-          <p data-aos="fade-left" data-aos-delay="400">
-            🎨 <strong>أبرز عناصر الواجهة:</strong>
-            <ul>
-              <li>تصميم متجاوب بالكامل باستخدام HTML، CSS، وJavaScript</li>
-              <li>أقسام لوحة التحكم: المنتجات، الطلبات، الفواتير</li>
-              <li>واجهة تفاعلية لإدارة المنتجات بشكل مباشر</li>
-            </ul>
-          </p>
-
-          <h4 data-aos="zoom-in" data-aos-delay="600">📅 مدة المشروع:</h4>
-          <p data-aos="fade-up" data-aos-delay="700">يونيو 2025 – يوليو 2025</p>
-
-          <h4 data-aos="zoom-in" data-aos-delay="800">🛠 التقنيات المستخدمة:</h4>
-          <div class="tech-stack" data-aos="fade-up" data-aos-delay="900">
-            <span class="tag"><i class="fa-brands fa-html5"></i> HTML5</span>
-            <span class="tag"><i class="fa-brands fa-css3-alt"></i> CSS</span>
-            <span class="tag"><i class="fa-brands fa-js"></i> JavaScript</span>
-            <span class="tag"><i class="fa-brands fa-php"></i> PHP</span>
-            <span class="tag"><i class="fa-solid fa-database"></i> MySQL</span>
-            <span class="tag"><i class="fa-brands fa-laravel"></i> Laravel</span>
-          </div>
+        <div class="case-col">
+          <figure class="device-frame">
+            <img src="images/Top1/Top11.png" alt="لقطة من لوحة تحكم TOP1sale" loading="lazy" />
+          </figure>
         </div>
       </div>
     </section>
 
-    <div class="main-image-wrapper">
-      <div class="image-container">
-        <img id="mainImage" src="images/Top1/Top11.png" alt="Main Image" class="main-image" />
+    <hr class="section-divider" />
+
+    <section class="specs-grid" aria-label="الميزات الرئيسية" data-aos="fade-up" data-i18n-specs="top1.specs"></section>
+
+    <hr class="section-divider" />
+
+    <section class="gallery-block" aria-label="معرض صور المشروع" data-aos="fade-up">
+      <div class="main-image-wrapper">
+        <div class="image-container">
+          <img id="mainImage" src="images/Top1/Top11.png" alt="صورة رئيسية من المنصة" class="main-image" loading="lazy" />
+        </div>
       </div>
-    </div>
 
-    <div class="thumbnail-row">
-      <img src="images/Top1/Top12.png" class="thumbnail active" onclick="switchImage(this)" alt="Top12">
-      <img src="images/Top1/Top13.png" class="thumbnail" onclick="switchImage(this)" alt="Top13">
-      <img src="images/Top1/Top4.png" class="thumbnail" onclick="switchImage(this)" alt="Top14">
-      <img src="images/Top1/Top16.png" class="thumbnail" onclick="switchImage(this)" alt="Top15">
-      <img src="images/Top1/Top17.png" class="thumbnail" onclick="switchImage(this)" alt="Top16">
-    </div>
+      <div class="thumbnail-row" role="list">
+        <img src="images/Top1/Top12.png" class="thumbnail active" onclick="switchImage(this)" alt="Top12" loading="lazy" role="listitem" />
+        <img src="images/Top1/Top13.png" class="thumbnail" onclick="switchImage(this)" alt="Top13" loading="lazy" role="listitem" />
+        <img src="images/Top1/Top4.png" class="thumbnail" onclick="switchImage(this)" alt="Top14" loading="lazy" role="listitem" />
+        <img src="images/Top1/Top16.png" class="thumbnail" onclick="switchImage(this)" alt="Top15" loading="lazy" role="listitem" />
+        <img src="images/Top1/Top17.png" class="thumbnail" onclick="switchImage(this)" alt="Top16" loading="lazy" role="listitem" />
+      </div>
+    </section>
 
-    <div class="explore-wrapper">
+    <div class="explore-wrapper" data-aos="zoom-in">
       <a href="index.html#projects" class="explore-btn-glow">
-        <span>استكشاف المزيد من المشاريع ←</span>
+        <span data-i18n="top1.explore">استكشاف المزيد من المشاريع ←</span>
       </a>
     </div>
 
-    <!-- Script -->
     <script src="script.js"></script>
-    <script>AOS.init();</script>
+    <script>
+      if (window.AOS) AOS.init({ duration: 900, once: true });
+
+      window.switchImage = function (el) {
+        document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+        el.classList.add('active');
+        document.getElementById('mainImage').src = el.src;
+      };
+
+      async function loadLocale(lang) {
+        const dict = await fetch(`lang/${lang}.json`, { cache: 'no-store' }).then(r => r.json());
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key] != null) {
+            if (key === 'top1.title') {
+              el.childNodes[0].nodeValue = dict[key] + ' ';
+            } else {
+              el.textContent = dict[key];
+            }
+          }
+        });
+
+        document.querySelectorAll('[data-i18n-list]').forEach(ul => {
+          const key = ul.getAttribute('data-i18n-list');
+          const arr = dict[key];
+          if (Array.isArray(arr)) ul.innerHTML = arr.map(i => `<li>${i}</li>`).join('');
+        });
+
+        const specsWrap = document.querySelector('[data-i18n-specs]');
+        if (specsWrap) {
+          const key = specsWrap.getAttribute('data-i18n-specs');
+          const arr = dict[key];
+          if (Array.isArray(arr)) {
+            specsWrap.innerHTML = arr
+              .map(
+                s => `
+              <article class="spec-card">
+                <i class="fa-solid fa-${s.icon}"></i>
+                <h4>${s.title}</h4>
+                <p>${s.desc}</p>
+              </article>`
+              )
+              .join('');
+          }
+        }
+
+        if (dict['top1.page.title']) document.title = dict['top1.page.title'];
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+        const btn = document.getElementById('langBtn');
+        if (btn) btn.textContent = lang === 'ar' ? 'English' : 'العربية';
+
+        localStorage.setItem('lang', lang);
+      }
+
+      (function initPageI18N() {
+        const saved = localStorage.getItem('lang');
+        const startLang = saved === 'en' ? 'en' : 'ar';
+        loadLocale(startLang);
+
+        const btn = document.getElementById('langBtn');
+        if (btn)
+          btn.addEventListener('click', () => {
+            const next = document.documentElement.lang === 'ar' ? 'en' : 'ar';
+            loadLocale(next);
+          });
+      })();
+    </script>
   </body>
 </html>

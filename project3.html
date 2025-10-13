@@ -3,102 +3,140 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>فاطمة | معرض الأعمال</title>
+    <title data-key="smsf.page.title">Saudi Mind Sports Federation</title>
 
-    <!-- الخط -->
     <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
-    <!-- التنسيقات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="style.css" />
-    <!-- مكتبة الأنميشن AOS -->
+
     <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-    <!-- خلفية متحركة -->
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
   </head>
 
   <body>
+    <nav class="bottom-navbar" aria-label="التنقل السفلي">
+      <a href="index.html#home" class="nav-icon" aria-label="الرئيسية"><i class="fa-solid fa-house"></i></a>
+      <a href="index.html#about" class="nav-icon" aria-label="عني"><i class="fa-solid fa-user"></i></a>
+      <a href="index.html#skills" class="nav-icon" aria-label="المهارات"><i class="fa-solid fa-brain"></i></a>
+      <a href="index.html#projects" class="nav-icon" aria-label="المشاريع"><i class="fa-solid fa-code"></i></a>
+    </nav>
 
-<!-- Bottom Navbar -->
-<div class="bottom-navbar">
-  <a href="#home" class="nav-icon" aria-label="Home"><i class="fa-solid fa-house"></i></a>
-  <a href="#about" class="nav-icon" aria-label="About"><i class="fa-solid fa-user"></i></a>
-  <a href="#skills" class="nav-icon" aria-label="Skills"><i class="fa-solid fa-brain"></i></a>
-  <a href="#projects" class="nav-icon" aria-label="Projects"><i class="fa-solid fa-code"></i></a>
-</div>
+    <button class="lang-switch" id="langBtn" type="button">English</button>
+    <div id="particles-js" aria-hidden="true"></div>
 
-    <!-- أيقونات -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <div id="particles-js"></div>
+    <section class="case-hero" data-aos="fade-up">
+      <div class="case-meta" role="list">
+        <span role="listitem" data-i18n="kids.meta.type">مشروع شخصي</span>
+        <span role="listitem" data-i18n="kids.meta.duration">25 نوفمبر 2024 – 2 ديسمبر 2024</span>
+        <span role="listitem" data-i18n="kids.meta.stack">Ajax • تقييمات • تعليقات فورية</span>
+      </div>
 
-    <div class="project-img" data-aos="zoom-in" data-aos-delay="1000">
-      <img class="project-screenshot" src="images/MoveHub/MoveHubintro-front.png" alt="صورة المشروع" />
-    </div>
+      <h2 class="case-title" data-i18n="kids.title">منصة أفلام الأطفال <span dir="ltr">Kids Media Platform</span></h2>
+      <p class="case-subtitle" data-i18n="kids.subtitle">استعراض عناوين مناسبة للأطفال مع تقييمات أولياء الأمور وتعليقات لحظية.</p>
 
-    <section class="project-detail">
-      <div class="container">
-        <div class="project-info">
-          <h2 data-aos="fade-up">منصة أفلام الأطفال KIDS MEDIA PLATFORM</h2>
+      <div class="case-grid">
+        <div class="case-col">
+          <h3 data-i18n="kids.idea.title">الفكرة والميزات</h3>
+          <ul class="case-list" data-i18n-list="kids.idea.items"></ul>
 
-          <p class="project-desc" data-aos="fade-right" data-aos-delay="100">
-            🎬 منصة ديناميكية مخصصة لعرض الأفلام والمسلسلات المناسبة للأطفال. تتيح للمستخدمين تصفح العناوين، وقراءة القصص التفصيلية، والتعرّف على الشخصيات، والفئات العمرية المقترحة.
-            كما تدعم تفاعل أولياء الأمور من خلال الإعجاب/عدم الإعجاب والمشاركة في التعليقات.
-          </p>
+          <h3 data-i18n="kids.ui.title">الواجهة وتجربة الاستخدام</h3>
+          <ul class="case-list" data-i18n-list="kids.ui.items"></ul>
 
-          <p data-aos="fade-right" data-aos-delay="200">
-            👨‍👩‍👧‍👦 <strong>تقييمات الوالدين:</strong> يمكن للآباء تسجيل الدخول وتقييم المحتوى باستخدام زر "إعجاب / عدم إعجاب".
-          </p>
+          <h3 data-i18n="kids.tech.title">التقنيات المستخدمة</h3>
+          <ul class="case-list" data-i18n-list="kids.tech.items"></ul>
+        </div>
 
-          <p data-aos="fade-up" data-aos-delay="300">
-            💬 <strong>تعليقات مباشرة:</strong> يتم تحديث التعليقات في الوقت الحقيقي باستخدام Ajax بدون إعادة تحميل الصفحة.
-          </p>
-
-          <p data-aos="fade-left" data-aos-delay="400">
-            📄 <strong>صفحات تفصيلية:</strong> كل فيلم أو مسلسل له صفحة خاصة تتضمن القصة، الشخصيات، المدة الزمنية، والفئة العمرية.
-          </p>
-
-          <p data-aos="fade-left" data-aos-delay="450">
-            📱 <strong>تصميم متجاوب:</strong> يعمل بسلاسة على جميع الأجهزة – الجوال، التابلت، والكمبيوتر.
-          </p>
-
-          <h4 data-aos="zoom-in" data-aos-delay="600">📅 مدة المشروع:</h4>
-          <p data-aos="fade-up" data-aos-delay="700">25 نوفمبر 2024 – 2 ديسمبر 2024</p>
-
-          <h4 data-aos="zoom-in" data-aos-delay="800">🛠 التقنيات المستخدمة:</h4>
-          <div class="tech-stack" data-aos="fade-up" data-aos-delay="900">
-            <span class="tag"><i class="fa-brands fa-html5"></i> HTML5</span>
-            <span class="tag"><i class="fa-brands fa-css3-alt"></i> CSS</span>
-            <span class="tag"><i class="fa-brands fa-js"></i> JavaScript</span>
-            <span class="tag"><i class="fa-brands fa-php"></i> PHP</span>
-            <span class="tag"><i class="fa-solid fa-database"></i> MySQL</span>
-            <span class="tag"><i class="fa-solid fa-bolt"></i> Ajax</span>
-          </div>
+        <div class="case-col">
+          <figure class="device-frame">
+            <img src="images/MoveHub/MoveHub1.png" alt="لقطة من المنصة" loading="lazy" />
+          </figure>
         </div>
       </div>
     </section>
 
-    <div class="main-image-wrapper">
-      <div class="image-container">
-        <img id="mainImage" src="images/Top1/Top11.png" alt="Main Image" class="main-image" />
+    <hr class="section-divider" />
+
+    <section class="specs-grid" aria-label="الميزات الرئيسية" data-aos="fade-up" data-i18n-specs="kids.specs"></section>
+
+    <hr class="section-divider" />
+
+    <section class="gallery-block" data-aos="fade-up">
+      <div class="main-image-wrapper">
+        <div class="image-container">
+          <img id="mainImage" src="images/MoveHub/MoveHub1.png" class="main-image" loading="lazy" />
+        </div>
       </div>
-    </div>
 
-    <div class="thumbnail-row">
-      <img src="images/MoveHub/MoveHub1.png" class="thumbnail active" onclick="switchImage(this)" alt="MoveHub1">
-      <img src="images/MoveHub/MoveHub22.png" class="thumbnail" onclick="switchImage(this)" alt="MoveHub2">
-      <img src="images/MoveHub/MoveHub3.png" class="thumbnail" onclick="switchImage(this)" alt="MoveHub3">
-      <img src="images/MoveHub/MoveHub4.png" class="thumbnail" onclick="switchImage(this)" alt="MoveHub4">
-      <img src="images/MoveHub/MoveHub5.png" class="thumbnail" onclick="switchImage(this)" alt="MoveHub5">
-    </div>
+      <div class="thumbnail-row" role="list">
+        <img src="images/MoveHub/MoveHub1.png" class="thumbnail active" onclick="switchImage(this)" loading="lazy" />
+        <img src="images/MoveHub/MoveHub22.png" class="thumbnail" onclick="switchImage(this)" loading="lazy" />
+        <img src="images/MoveHub/MoveHub3.png" class="thumbnail" onclick="switchImage(this)" loading="lazy" />
+        <img src="images/MoveHub/MoveHub4.png" class="thumbnail" onclick="switchImage(this)" loading="lazy" />
+        <img src="images/MoveHub/MoveHub5.png" class="thumbnail" onclick="switchImage(this)" loading="lazy" />
+      </div>
+    </section>
 
-    <div class="explore-wrapper">
+    <div class="explore-wrapper" data-aos="zoom-in">
       <a href="index.html#projects" class="explore-btn-glow">
-        <span>استكشاف المزيد من المشاريع ←</span>
+        <span data-i18n="kids.explore">استكشاف المزيد من المشاريع ←</span>
       </a>
     </div>
 
-    <!-- سكربت -->
     <script src="script.js"></script>
-    <script>AOS.init();</script>
+    <script>
+      if (window.AOS) AOS.init({ duration: 900, once: true });
 
+      window.switchImage = function (el) {
+        document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+        el.classList.add('active');
+        document.getElementById('mainImage').src = el.src;
+      };
+
+      async function loadLocale(lang) {
+        const dict = await fetch(`lang/${lang}.json`).then(r => r.json());
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key] != null) el.textContent = dict[key];
+        });
+
+        document.querySelectorAll('[data-i18n-list]').forEach(ul => {
+          const key = ul.getAttribute('data-i18n-list');
+          const arr = dict[key];
+          if (Array.isArray(arr)) ul.innerHTML = arr.map(i => `<li>${i}</li>`).join('');
+        });
+
+        const specs = dict['kids.specs'];
+        const specsWrap = document.querySelector('[data-i18n-specs]');
+        if (specs && specsWrap) {
+          specsWrap.innerHTML = specs
+            .map(
+              s => `
+            <article class="spec-card">
+              <i class="fa-solid fa-${s.icon}"></i>
+              <h4>${s.title}</h4>
+              <p>${s.desc}</p>
+            </article>`
+            )
+            .join('');
+        }
+
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        document.title = dict['kids.page.title'];
+        document.getElementById('langBtn').textContent = lang === 'ar' ? 'English' : 'العربية';
+        localStorage.setItem('lang', lang);
+      }
+
+      (function init() {
+        const saved = localStorage.getItem('lang') || 'ar';
+        loadLocale(saved);
+        document.getElementById('langBtn').addEventListener('click', () => {
+          const next = document.documentElement.lang === 'ar' ? 'en' : 'ar';
+          loadLocale(next);
+        });
+      })();
+    </script>
   </body>
 </html>

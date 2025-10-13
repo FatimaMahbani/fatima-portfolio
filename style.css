@@ -60,6 +60,315 @@ html[lang="ar"] {
   text-align: center;
 }
 
+/* الكارد داخل الهيرو */
+.hero {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.hero-card{
+  width: min(100%, 980px);
+  margin-inline: auto;
+  padding: clamp(24px, 5vw, 56px);
+  border-radius: 24px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 18px 60px rgba(0,0,0,.35), 0 0 60px rgba(139,92,246,.14);
+  position: relative;
+  z-index: 1; /* فوق particles */
+}
+
+.hero-title{
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  margin: 0 0 10px;
+  letter-spacing: -0.3px;
+  color: var(--primary);
+  text-align: center;
+  text-shadow: 0 0 3px var(--accent);
+}
+
+.hero-subtitle{
+  max-width: 820px;
+  margin: 18px auto 0;
+  text-align: center;
+  color: #d9d9e0;
+}
+
+.hero-actions{
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* أزرار كبسولة */
+.btn-pill{
+  display:inline-block;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .2s ease;
+}
+.btn-pill--primary{
+  background: var(--primary);
+  color: #fff;
+  border: 1px solid transparent;
+  box-shadow: 0 8px 20px rgba(139,92,246,.35);
+}
+.btn-pill--primary:hover{ transform: translateY(-2px); }
+
+.btn-pill--ghost{
+  background: transparent;
+  color: var(--text, #fff);
+  border: 1px solid rgba(255,255,255,.25);
+}
+.btn-pill--ghost:hover{ background: rgba(255,255,255,.06); }
+
+/* موبايل */
+@media (max-width: 640px){
+  .hero-card{ border-radius:18px; padding: 22px; }
+}
+/* ========= Hero “Neon Glow Card” ========= */
+.hero{
+  min-height:100vh; display:grid; place-items:center; padding:24px; position:relative; z-index:1;
+}
+.hero-card--neon{
+  position:relative;
+  width:min(100%, 980px);
+  padding:clamp(28px, 6vw, 64px);
+  border-radius:26px;
+  background: rgba(18, 18, 24, .72);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.06);
+  box-shadow:
+    0 20px 60px rgba(0,0,0,.45),
+    0 0 140px rgba(139,92,246,.18) inset; /* وهج داخلي خفيف */
+  overflow:hidden;
+  text-align:center;
+}
+
+/* إطار متدرّج متحرك حول الكارد */
+.hero-card--neon .glow-border{
+  position:absolute; inset: -2px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from 0deg,
+    #8b5cf6, #c084fc, #60a5fa, #8b5cf6
+  );
+  filter: blur(6px);
+  z-index: -1;
+  animation: spinBorder 8s linear infinite;
+  mask: 
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  padding: 2px;                 /* سماكة الإطار */
+  -webkit-mask-composite: xor;  /* يظهر كإطار فقط */
+          mask-composite: exclude;
+}
+@keyframes spinBorder { to { transform: rotate(360deg); } }
+
+/* عناوين ولمعة مارة */
+.hero-title{
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #eae6ff;
+  margin: 8px 0 12px;
+  letter-spacing: -0.3px;
+}
+.glow-sweep{
+  position:relative;
+  display:inline-block;
+  isolation:isolate;
+}
+
+
+.glow-sweep::after{
+  content:"";
+  position:absolute; inset:-4px;
+  background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.25), transparent 70%);
+  transform: translateX(-120%);
+  animation: sweep 4s ease-in-out infinite;
+  mix-blend-mode: screen; pointer-events:none;
+}
+@keyframes sweep {
+  0%, 60% { transform: translateX(-120%); }
+  75%     { transform: translateX(120%); }
+  100%    { transform: translateX(120%); }
+}
+
+@media (prefers-reduced-motion: no-preference){
+  .hero-card{
+    animation: cardGlow 1.2s ease 0.65s both;
+  }
+  @keyframes cardGlow{
+    0%{ box-shadow: 0 20px 60px rgba(0,0,0,.45), 0 0 0 rgba(139,92,246,0); }
+    100%{ box-shadow: 0 20px 60px rgba(0,0,0,.45), 0 0 140px rgba(139,92,246,.12) inset; }
+  }
+}
+
+/* بادج أعلى الكارد */
+.hero-head{ display:flex; justify-content:center; margin-bottom:10px; }
+.badge-pill{
+  padding:8px 14px; border-radius:999px; font-size:.9rem;
+  background: rgba(167,139,250,.12);
+  color:#f3f3ff; border:1px solid rgba(167,139,250,.35);
+  box-shadow: 0 6px 18px rgba(139,92,246,.25);
+}
+/* ========= Hero “Neon Glow Card” ========= */
+.hero{
+  min-height:100vh; display:grid; place-items:center; padding:24px; position:relative; z-index:1;
+}
+.hero-card--neon{
+  position:relative;
+  width:min(100%, 980px);
+  padding:clamp(28px, 6vw, 64px);
+  border-radius:26px;
+  background: rgba(18, 18, 24, .72);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.06);
+  box-shadow:
+    0 20px 60px rgba(0,0,0,.45),
+    0 0 140px rgba(139,92,246,.18) inset; /* وهج داخلي خفيف */
+  overflow:hidden;
+  text-align:center;
+}
+
+/* إطار متدرّج متحرك حول الكارد */
+.hero-card--neon .glow-border{
+  position:absolute; inset: -2px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from 0deg,
+    #8b5cf6, #c084fc, #60a5fa, #8b5cf6
+  );
+  filter: blur(6px);
+  z-index: -1;
+  animation: spinBorder 8s linear infinite;
+  mask: 
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  padding: 2px;                 /* سماكة الإطار */
+  -webkit-mask-composite: xor;  /* يظهر كإطار فقط */
+          mask-composite: exclude;
+}
+@keyframes spinBorder { to { transform: rotate(360deg); } }
+
+/* عناوين ولمعة مارة */
+.hero-title{
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #eae6ff;
+  margin: 8px 0 12px;
+  letter-spacing: -0.3px;
+}
+.glow-sweep{
+  position:relative;
+  display:inline-block;
+  isolation:isolate;
+}
+.glow-sweep::after{
+  content:"";
+  position:absolute; inset:-4px;
+  background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.25), transparent 70%);
+  transform: translateX(-120%);
+  animation: sweep 4s ease-in-out infinite;
+  mix-blend-mode: screen; pointer-events:none;
+}
+@keyframes sweep {
+  0%, 60% { transform: translateX(-120%); }
+  75%     { transform: translateX(120%); }
+  100%    { transform: translateX(120%); }
+}
+
+/* بادج أعلى الكارد */
+.hero-head{ display:flex; justify-content:center; margin-bottom:10px; }
+.badge-pill{
+  padding:8px 14px; border-radius:999px; font-size:.9rem;
+  background: rgba(167,139,250,.12);
+  color:#f3f3ff; border:1px solid rgba(167,139,250,.35);
+  box-shadow: 0 6px 18px rgba(139,92,246,.25);
+}
+
+/* نص */
+.hero-desc{
+  color:#d9d9e0; line-height:1.9;
+  max-width: 820px; margin: 16px auto 0;
+}
+
+/* أزرار نيو-جلوي */
+.btn-neo{
+  display:inline-block; padding:12px 24px; border-radius: 999px;
+  font-weight:700; text-decoration:none; transition: transform .18s ease, box-shadow .18s ease, background .18s;
+  margin: 10px 6px 0;
+}
+.btn-neo--primary{
+  color:#0b0b12; 
+  background: radial-gradient(140% 140% at 50% 0%, #c084fc 0%, #8b5cf6 40%, #7c3aed 100%);
+  box-shadow:
+    0 12px 30px rgba(139,92,246,.45),
+    0 0 25px rgba(192,132,252,.35);
+}
+
+.btn-neo--primary:hover{ transform: translateY(-2px) scale(1.01); }
+.btn-neo--ghost{
+  color:#ececff; background: rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.2);
+  box-shadow: 0 8px 24px rgba(0,0,0,.25);
+}
+.btn-neo--ghost:hover{ background: rgba(255,255,255,.12); }
+
+/* Chips */
+.hero-chips{
+  margin: 18px 0 0; padding:0; list-style:none;
+  display:flex; gap:10px; justify-content:center; flex-wrap:wrap;
+}
+.hero-chips li{
+  padding:8px 14px; border-radius:999px; background:#1c1c24;
+  border:1px solid rgba(255,255,255,.08); color:#ddd; font-size:.92rem;
+}
+
+
+/* كرات ضوئية لطيفة */
+.orb{
+  position:absolute; border-radius:50%;
+  filter: blur(14px); opacity:.35; pointer-events:none;
+  animation: floatY 6s ease-in-out infinite alternate;
+}
+.orb-1{ width:180px; height:180px; top:-40px; inset-inline-start:-30px;
+  background: radial-gradient(circle at 30% 30%, #c084fc, transparent 60%);
+}
+.orb-2{ width:140px; height:140px; bottom:-30px; inset-inline-end:-20px;
+  background: radial-gradient(circle at 70% 70%, #60a5fa, transparent 55%);
+  animation-duration:7s;
+}
+@keyframes floatY { to { transform: translateY(18px); } }
+
+/* استجابة */
+@media (max-width:640px){
+  .hero-card--neon{ border-radius:20px; padding:22px; }
+  .btn-neo{ width:100%; text-align:center; }
+}
+.name{
+  font-family: "Tajawal","Segoe UI",system-ui,sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  margin: 6px 0 12px;
+  text-align: center;
+  line-height: 1.15;
+  font-size: clamp(28px,4.6vw,56px);
+}
+.name--elegant{
+  background: linear-gradient(90deg,#EDEAFB 0%, #C9B7FF 40%, #A48BFF 75%, #8F86FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 1px rgba(164,139,255,.15);
+}
+
+
+
 /* العنوان الرئيسي */
 .hero h1 {
   font-size: 2.8rem;
@@ -301,48 +610,107 @@ html[lang="ar"] {
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 20px;
     }
-    .project-card {
-      background-color: #1a1a1a;
-      padding: 25px;
-      border-radius: 12px;
-      text-decoration: none;
-      color: white;
-      border: 1px solid transparent;
-      transition: all 0.3s ease;
-    }
-    .project-card:hover {
-      border-color: #8A2BE2;
-      transform: scale(1.02);
-    }
-    .project-card .emoji {
-      font-size: 2rem;
-      display: block;
-      margin-bottom: 10px;
-    }
-    .project-card h3 {
-      margin: 0 0 10px;
-      font-size: 1.2rem;
-    }
-    .project-card p {
-      margin: 0;
-      font-size: 0.95rem;
-      color: #ccc;
-    }
 
-
-.project-detail {
-  background-color: #0f0f0f;
-  color: #f5f5f5;
-  padding: 80px 20px;
-}
-
-.project-detail .container {
+    
+/* ===== Project Card (clean + fixed actions at bottom) ===== */
+.project-card{
+  position: relative;
   display: flex;
-  flex-wrap: wrap;
-  gap: 50px;
-  align-items: center;
-  justify-content: space-between;
+  flex-direction: column;
+  gap: 12px;
+
+  background:#16151a;
+  color:#fff;
+  border:1px solid rgba(139,92,246,.14);
+  border-radius:16px;
+  box-shadow:0 6px 18px rgba(0,0,0,.25);
+
+  /* نحجز مساحة ثابتة للأزرار بأسفل الكارد */
+  padding:22px;
+  padding-bottom:72px;
+
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  overflow:hidden;
 }
+
+.project-card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(139,92,246,.32);
+  box-shadow:0 12px 28px rgba(0,0,0,.33);
+}
+
+/* العنوان */
+.project-card h3{
+  margin:0 0 .6rem 0;
+  font-size:1.06rem;
+  line-height:1.5;
+  color:#efe9ff;
+}
+
+
+.project-card p{
+  margin:0;
+  color:#d6cffb;
+  line-height:1.8;
+  display:-webkit-box;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+
+/* أيقونة الكارد */
+.project-card .emoji{
+  font-size:1.2rem;
+  opacity:.9;
+}
+
+/* ===== الأزرار: مثبتة في أسفل الكارد، لا تأخذ العرض كامل ===== */
+.project-actions{
+  position:absolute;
+  left:22px;
+  right:22px;
+  bottom:16px;
+
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:flex-start;  /* غيّريها لـ flex-end إذا تبي الأزرار يمين */
+}
+
+
+.details-btn,
+.visit-btn{
+  appearance:none;
+  background:rgba(139,92,246,.18);
+  border:1px solid rgba(139,92,246,.42);
+  color:#fff;
+  width: 40%; 
+  padding:8px 14px;
+  border-radius:10px;
+  font-size:.9rem;
+  line-height:1;
+  cursor:pointer;
+  text-decoration:none;
+  white-space:nowrap;     /* يمنع تمدد العرض */
+  transition:background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.details-btn:hover,
+.visit-btn:hover{
+  background:rgba(139,92,246,.32);
+  border-color:rgba(139,92,246,.6);
+  transform:translateY(-1px);
+}
+
+/* RTL: اجعلها تلتصق باليمين */
+html[dir="rtl"] .project-actions{ justify-content:flex-end; }
+
+/* Responsive tweaks */
+@media (max-width:640px){
+  .project-card{ padding:18px 16px 66px; }
+  .project-actions{ left:16px; right:16px; bottom:14px; gap:8px; }
+}
+
 
 .project-info {
   flex: 1;
@@ -377,20 +745,65 @@ html[lang="ar"] {
   color: #ddd;
   border: 1px solid #8a2be2;
 }
-
 .visit-btn {
-  padding: 12px 22px;
-  background-color: var(--primary);
-  color: white;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  padding: 12px 26px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #fff;
+
+  background: linear-gradient(135deg, var(--primary), #7f52ff);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
   text-decoration: none;
-  border-radius: 8px;
-  transition: 0.3s;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.25);
+  z-index: 0; /* 👈 مهم */
 }
+
+/* خلفية متحركة على hover */
+.visit-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #b08bff, #6d3eff);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 10px;
+  z-index: -1; 
+}
+
+.visit-btn:hover::before {
+  opacity: 1;
+}
+
 
 .visit-btn:hover {
-  background-color: var(--accent);
-  color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(155, 100, 255, 0.5);
+  color: #fff;
+  animation: pulse-glow 1.6s infinite;
 }
+
+.visit-btn span {
+  position: relative;
+  z-index: 2;
+}
+
+
+@keyframes pulse-glow {
+  0% { box-shadow: 0 0 8px rgba(155, 100, 255, 0.3); }
+  50% { box-shadow: 0 0 16px rgba(155, 100, 255, 0.55); }
+  100% { box-shadow: 0 0 8px rgba(155, 100, 255, 0.3); }
+}
+
 
 .project-img {
   flex: 1;
@@ -905,3 +1318,265 @@ html[lang="ar"] {
   border-radius: 10px;
   box-shadow: 0 0 16px rgba(163, 113, 255, 0.2);
 }
+.project-actions {
+  position: absolute;
+  bottom: 12px;
+  left: 16px;
+  display: flex;
+  gap: 8px;
+}
+/* وسّطي الحاوية فعليًا */
+.certificates-section .container{
+  max-width: 1200px;
+  margin-inline: auto;     /* بدل margin-left/right */
+  padding-inline: 16px;    /* مسافة جانبية داخلية */
+  box-sizing: border-box;
+}
+
+/* الكرت الخارجي يبقى بعرض الحاوية ومتمركز */
+.main-image-wrapper{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 0 24px rgba(163,113,255,0.3);
+}
+
+/* لا تعكس الاتجاه. في RTL, row يعني من اليمين لليسار تلقائيًا */
+.certificates-wrapper{
+  display: flex;
+  flex-direction: row;     /* كان row-reverse */
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center; /* يبقي الكتلتين في الوسط */
+  width: 100%;
+}
+
+/* ثبتي عرض العمود الجانبي */
+.cert-list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 0 0 240px;         /* عمود ثابت العرض */
+  align-self: flex-start;  /* يبدأ من أعلى */
+}
+
+/* خلي المحتوى يتمدد ويُوسّط داخله */
+.cert-content{
+  flex: 1 1 0;
+  min-width: 280px;
+}
+
+/* تحسين بسيط لمظهر العناصر النشطة */
+.cert-list li{
+  padding: 10px 16px;
+  margin-bottom: 10px;
+  border-inline-start: 3px solid transparent;  /* منطقي بدل right/left */
+  color: #ccc;
+  cursor: pointer;
+  transition: .3s;
+}
+.cert-list li.active,
+.cert-list li:hover{
+  color: #a371ff;
+  border-inline-start-color: #a371ff;
+  background: rgba(163,113,255,.05);
+  border-radius: 8px;
+}
+/* حدود أضيق للحاوية العامة */
+.certificates-section .container{
+  max-width: 1100px;         /* كان 1200 */
+}
+
+/* الكرت الخارجي أصغر ومتمركز */
+.main-image-wrapper{
+  max-width: 980px;          /* حد أقصى للكرت */
+  padding: 20px 22px;        /* كان 30px */
+  box-shadow: 0 0 18px rgba(163,113,255,0.22);
+}
+
+/* العمودين: فجوة أصغر */
+.certificates-wrapper{
+  gap: 16px;                 /* كان 24/40 */
+}
+
+/* القائمة الجانبية أنحف */
+.cert-list{
+  flex: 0 0 200px;           /* كان 240px */
+}
+
+/* محتوى الشهادة له حد أقصى */
+.cert-content{
+  flex: 1 1 0;
+  max-width: 700px;          /* يمنع التمدد الزايد */
+}
+
+/* عنوان القسم أصغر شوي */
+.section-title{
+  font-size: 2rem;           /* كان 2.5rem */
+  margin-bottom: 28px;       /* كان 40px */
+}
+
+/* صورة الشهادة: ضبط ارتفاع ومعاينة أنظف */
+.cert-box img{
+  max-width: 100%;
+  max-height: 420px;         /* يمنع الطول المبالغ */
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin-top: 12px;
+}
+
+/* سلوك موبايل */
+@media (max-width: 768px){
+  .main-image-wrapper{ max-width: 100%; padding: 14px; }
+  .certificates-wrapper{ flex-direction: column; gap: 12px; }
+  .cert-list{ flex-basis: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .cert-list li{ margin: 0; padding: 10px 12px; }
+  .cert-content{ max-width: 100%; }
+  .section-title{ font-size: 1.6rem; margin-bottom: 18px; }
+  .cert-box img{ max-height: 320px; }
+}
+
+
+
+
+.about-text p {
+  margin-bottom: 1.4rem;
+  line-height: 1.9;
+  color: #ddd;
+  font-size: 1.05rem;
+}
+
+.about-text strong {
+  color: #b68eff;
+}
+
+
+/* ===== Case Study Shell ===== */
+.case-hero{
+  position:relative; z-index:1;
+  max-width:1100px; margin:80px auto 50px;
+  padding:clamp(24px,5vw,48px);
+  border-radius:22px;
+  background:rgba(18,18,24,.72);
+  border:1px solid rgba(255,255,255,.06);
+  backdrop-filter:blur(10px);
+  box-shadow:0 20px 60px rgba(0,0,0,.45), 0 0 120px rgba(139,92,246,.14) inset;
+}
+.case-meta{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:8px;}
+.case-meta span{padding:8px 12px;border-radius:999px;font-size:.9rem;background:rgba(167,139,250,.12);color:#f3f3ff;border:1px solid rgba(167,139,250,.35);}
+.case-title{text-align:center;font-size:clamp(1.8rem,3.8vw,2.6rem);color:#eae6ff;margin:10px 0 6px;text-shadow:0 0 6px rgba(192,132,252,.16);}
+.case-subtitle{text-align:center;color:#cfcfe8;margin:0 0 18px;}
+.case-grid{display:grid;gap:28px;grid-template-columns:1.15fr .85fr;}
+@media(max-width:980px){.case-grid{grid-template-columns:1fr;}}
+
+.case-col h3{margin:18px 0 8px;color:var(--primary, #b085ff);}
+.case-list{margin:0;padding-inline-start:1.2rem;color:#d9d9e0;line-height:1.9;}
+
+/* جهاز/موكاب */
+.device-frame{margin:6px 0 0;padding:12px;background:#0f0f12;border-radius:16px;border:1px solid rgba(255,255,255,.05);box-shadow:0 12px 30px rgba(0,0,0,.35);}
+.device-frame img{width:100%;height:auto;border-radius:10px;display:block;}
+
+/* فاصل متوهّج */
+.section-divider{margin:40px auto;width:min(92%,1040px);height:2px;border:0;background:linear-gradient(90deg,transparent,rgba(163,113,255,.6),transparent);filter:drop-shadow(0 0 8px rgba(163,113,255,.35));}
+
+/* بطاقات مواصفات */
+.specs-grid{max-width:1100px;margin:20px auto 50px;padding:0 14px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));}
+.spec-card{background:#1e1e24;border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:16px;text-align:center;color:#ececff;transition:.2s;box-shadow:0 6px 18px rgba(0,0,0,.25);}
+.spec-card:hover{transform:translateY(-4px);border-color:rgba(163,113,255,.45);}
+.spec-card i{font-size:22px;margin-bottom:8px;color:var(--accent,#b388ff);}
+.spec-card h4{margin:6px 0 4px;font-size:1.02rem;color:#fff;}
+.spec-card p{margin:0;color:#cfcfe0;}
+
+/* المعرض */
+.gallery-block{max-width:1100px;margin:0 auto 18px;padding:0 14px;}
+.main-image-wrapper{margin:0 0 12px;}
+.image-container{border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.06);box-shadow:0 12px 30px rgba(0,0,0,.35);}
+.main-image{width:100%;height:auto;display:block;}
+.thumbnail-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:10px;}
+.thumbnail{width:120px;height:72px;object-fit:cover;border-radius:10px;opacity:.7;cursor:pointer;border:1px solid rgba(255,255,255,.1);transition:.2s;}
+.thumbnail:hover{opacity:1;transform:translateY(-2px);}
+.thumbnail.active{opacity:1;outline:2px solid var(--accent,#b388ff);}
+
+/* الـ CTA الأساسي */
+.sticky-cta {
+  position: fixed;
+  left: 50%;
+  bottom: 40px;
+  transform: translateX(-50%);
+  z-index: 50;
+  background: rgba(28, 28, 36, 0.9);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 12px 16px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: 90%;
+  max-width: 1100px;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* تظهر عند التمرير */
+.sticky-cta.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* لما توصل لآخر الصفحة */
+.sticky-cta.move-up {
+  transform: translateX(-50%) translateY(-80px); /* يطلع فوق */
+}
+/* الوضع الطبيعي */
+.sticky-cta {
+  position: fixed;
+  left: 50%;
+  bottom: 40px;
+  transform: translateX(-50%);
+  transition: transform .4s ease, opacity .4s ease;
+}
+
+/* لما تكون ظاهرة */
+.sticky-cta.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* عند آخر الصفحة: ارفعيه 200px */
+.sticky-cta.move-up {
+  transform: translateX(-50%) translateY(-650px);
+}
+
+/* مساحة تحتية حتى ما يتغطى المحتوى */
+body { padding-bottom: 120px; }
+
+@media(max-width:720px){.sticky-cta{flex-direction:column;align-items:stretch;}}
+.chip-list{list-style:none;padding:0;margin:0;display:flex;gap:8px;flex-wrap:wrap;}
+.chip-list li{padding:8px 12px;border-radius:999px;font-size:.88rem;color:#ddd;background:#1c1c24;border:1px solid rgba(255,255,255,.08);}
+.cta-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.btn-neo{display:inline-block;padding:10px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.2);text-decoration:none;}
+.btn-neo--primary{background:var(--primary,#7c4dff);color:#fff;}
+.btn-neo--ghost{background:transparent;color:#e9e9f2;}
+.btn-neo--primary:hover{filter:brightness(1.08);}
+.btn-neo--ghost:hover{background:rgba(255,255,255,.06);}
+
+/* صورة الغلاف */
+.project-img{display:flex;justify-content:center;margin-top:30px;}
+.project-screenshot{width:min(1100px,92%);border-radius:18px;border:1px solid rgba(255,255,255,.06);box-shadow:0 12px 30px rgba(0,0,0,.35);}
+
+/* ستارة لطيفة فوق الخلفية المتحركة (تخفيف الحركة) */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(1200px 600px at 50% -10%, rgba(163,113,255,.08), transparent 60%);}
+
+
+/* تحسين قصّ لقطات الجوال في معرض EZ MOVE */
+.ezmove-thumb{ aspect-ratio: 9/16; width: 110px; height: auto; object-fit: cover; }
+.ezmove-style .image-container{ background:#0f0f12; }

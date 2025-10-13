@@ -3,108 +3,169 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>فاطمة | معرض الأعمال</title>
-    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
-ئ
+    <title data-i18n="sm.page.title">فاطمة | Skill Master</title>
 
-    <!-- الخط -->
     <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
-
-    <!-- التنسيقات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="style.css" />
-    <!-- مكتبة الأنميشن -->
+
     <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-    <!-- خلفية متحركة -->
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
   </head>
 
   <body>
+    <button class="lang-switch" id="langBtn" type="button">English</button>
 
-<!-- Bottom Navbar -->
-<div class="bottom-navbar">
-  <a href="#home" class="nav-icon" aria-label="Home"><i class="fa-solid fa-house"></i></a>
-  <a href="#about" class="nav-icon" aria-label="About"><i class="fa-solid fa-user"></i></a>
-  <a href="#skills" class="nav-icon" aria-label="Skills"><i class="fa-solid fa-brain"></i></a>
-  <a href="#projects" class="nav-icon" aria-label="Projects"><i class="fa-solid fa-code"></i></a>
-</div>
+    <nav class="bottom-navbar" aria-label="التنقل السفلي">
+      <a href="index.html#home" class="nav-icon" aria-label="الرئيسية"><i class="fa-solid fa-house"></i></a>
+      <a href="index.html#about" class="nav-icon" aria-label="عني"><i class="fa-solid fa-user"></i></a>
+      <a href="index.html#skills" class="nav-icon" aria-label="المهارات"><i class="fa-solid fa-brain"></i></a>
+      <a href="index.html#projects" class="nav-icon" aria-label="المشاريع"><i class="fa-solid fa-code"></i></a>
+    </nav>
 
-<!-- أيقونات -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-<!-- خلفية -->
-<div id="particles-js"></div>
+    <div id="particles-js" aria-hidden="true"></div>
 
-<div class="project-img" data-aos="zoom-in" data-aos-delay="1000">
-  <img class="project-screenshot" src="images/SkilMaster/SkilMasterintro-front.png" alt="صورة مشروع Skill Master" />
-</div>
-
-<section class="project-detail">
-  <div class="container">
-    <div class="project-info">
-      <h2 data-aos="fade-up">Skill Master – منصة لتعلم البرمجة</h2>
-
-      <p class="project-desc" data-aos="fade-right" data-aos-delay="100">
-        💻 منصة تعليمية تهدف لمساعدة المبتدئين في تعلم البرمجة من خلال دورات منظمة، وخيارات تصفية حسب اللغة، مع نموذج تسجيل بسيط. 
-        يمكن للزوار التسجيل باستخدام الاسم ورقم الجوال فقط، ومن ثم تصفح المسارات البرمجية المتاحة.
-      </p>
-
-      <p data-aos="fade-right" data-aos-delay="200">
-        📚 <strong>كتالوج الدورات:</strong> تصفح لغات برمجة متنوعة مع إمكانية التصفية لاختيار مسارك التعليمي.
-      </p>
-
-      <p data-aos="fade-up" data-aos-delay="300">
-        📆 <strong>تحديد تاريخ البدء:</strong> يمكن للمتعلم اختيار الدورة وتحديد تاريخ البدء المناسب له.
-      </p>
-
-      <p data-aos="fade-left" data-aos-delay="400">
-        ✅ <strong>تأكيد الانضمام:</strong> بعد اختيار الدورة، يتلقى المستخدم تأكيدًا بانضمامه للجلسة التعليمية.
-      </p>
-
-      <p data-aos="fade-left" data-aos-delay="450">
-        🧰 <strong>قسم الخدمات:</strong> يعرض الخدمات المقدمة في المنصة بوضوح، مثل الإرشاد والدعم والمهام التفاعلية.
-      </p>
-
-      <p data-aos="fade-left" data-aos-delay="500">
-        ❓ <strong>قسم الأسئلة الشائعة:</strong> يحتوي على إجابات لأكثر الأسئلة شيوعًا لتوضيح الأمور للمستخدمين الجدد.
-      </p>
-
-      <h4 data-aos="zoom-in" data-aos-delay="600">📅 مدة المشروع:</h4>
-      <p data-aos="fade-up" data-aos-delay="700">يوليو 2024 – أسبوع واحد</p>
-
-      <h4 data-aos="zoom-in" data-aos-delay="800">🛠 التقنيات المستخدمة:</h4>
-      <div class="tech-stack" data-aos="fade-up" data-aos-delay="900">
-        <span class="tag"><i class="fa-brands fa-html5"></i> HTML</span>
-        <span class="tag"><i class="fa-brands fa-css3-alt"></i> CSS</span>
-        <span class="tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+    <section class="case-hero" data-aos="fade-up">
+      <div class="case-meta" role="list">
+        <span role="listitem" data-i18n="sm.meta.type">مشروع شخصي</span>
+        <span role="listitem" data-i18n="sm.meta.duration">يوليو 2024 – أسبوع واحد</span>
+        <span role="listitem" data-i18n="sm.meta.stack">Frontend • JavaScript</span>
       </div>
-    </div>
-  </div>
-</section>
 
-<div class="main-image-wrapper">
-  <div class="image-container">
-    <img id="mainImage" src="images/SkilMaster/SkilMaster1.png" alt="الصورة الرئيسية" class="main-image" />
-  </div>
-</div>
+      <h2 class="case-title" data-i18n="sm.title">Skill Master – منصة لتعلّم البرمجة</h2>
+      <p class="case-subtitle" data-i18n="sm.subtitle">منصة تعليمية تفاعلية تساعد المبتدئين على اختيار مسارهم البرمجي بسهولة.</p>
 
-<div class="thumbnail-row">
-  <img src="images/SkilMaster/SkilMaster1.png" class="thumbnail active" onclick="switchImage(this)" alt="SkillMaster1">
-  <img src="images/SkilMaster/SkilMaster2.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster2">
-  <img src="images/SkilMaster/SkilMaster3.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster3">
-  <img src="images/SkilMaster/SkilMaster4.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster4">
-  <img src="images/SkilMaster/SkilMaster5.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster5">
-  <img src="images/SkilMaster/SkilMaster6.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster6">
-</div>
+      <div class="case-grid">
+        <div class="case-col">
+          <h3 data-i18n="sm.features.title">الميزات الأساسية</h3>
+          <ul class="case-list" data-i18n-list="sm.features.items"></ul>
 
-<div class="explore-wrapper">
-  <a href="index-ar.html#projects" class="explore-btn-glow">
-    <span>استكشاف المزيد من المشاريع ←</span>
-  </a>
-</div>
+          <h3 data-i18n="sm.ux.title">تجربة المستخدم</h3>
+          <ul class="case-list" data-i18n-list="sm.ux.items"></ul>
 
-<!-- السكربتات -->
-<script src="script.js"></script>
-<script>AOS.init();</script>
+          <h3 data-i18n="sm.tech.title">التقنيات</h3>
+          <ul class="case-list" data-i18n-list="sm.tech.items"></ul>
+        </div>
 
-</body>
+        <div class="case-col">
+          <figure class="device-frame">
+            <img src="images/SkilMaster/SkilMaster1.png" alt="لقطة من موقع Skill Master" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <section class="specs-grid" aria-label="الميزات الرئيسية" data-aos="fade-up" data-i18n-specs="sm.specs"></section>
+
+    <hr class="section-divider" />
+
+    <section class="gallery-block" data-aos="fade-up" aria-label="معرض صور المشروع">
+      <div class="main-image-wrapper">
+        <div class="image-container">
+          <img id="mainImage" src="images/SkilMaster/SkilMaster1.png" alt="الصورة الرئيسية" class="main-image" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="thumbnail-row" role="list">
+        <img src="images/SkilMaster/SkilMaster1.png" class="thumbnail active" onclick="switchImage(this)" alt="SkillMaster1" role="listitem" loading="lazy" />
+        <img src="images/SkilMaster/SkilMaster2.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster2" role="listitem" loading="lazy" />
+        <img src="images/SkilMaster/SkilMaster3.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster3" role="listitem" loading="lazy" />
+        <img src="images/SkilMaster/SkilMaster4.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster4" role="listitem" loading="lazy" />
+        <img src="images/SkilMaster/SkilMaster5.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster5" role="listitem" loading="lazy" />
+        <img src="images/SkilMaster/SkilMaster6.png" class="thumbnail" onclick="switchImage(this)" alt="SkillMaster6" role="listitem" loading="lazy" />
+      </div>
+    </section>
+
+    <aside class="sticky-cta" aria-label="روابط سريعة">
+      <ul class="chip-list" data-i18n-list="sm.cta.tags"></ul>
+      <div class="cta-actions">
+        <a class="btn-neo btn-neo--ghost" href="index.html#projects" data-i18n="sm.cta.back">عودة للمشاريع</a>
+      </div>
+    </aside>
+
+    <script>
+      if (window.AOS) AOS.init({ duration: 900, once: true });
+
+      window.switchImage = function (el) {
+        document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+        el.classList.add('active');
+        document.getElementById('mainImage').src = el.src;
+      };
+
+      const stickyCta = document.querySelector('.sticky-cta');
+      function handleCta() {
+        (window.scrollY > 400) ? stickyCta.classList.add('visible') : stickyCta.classList.remove('visible');
+      }
+      window.addEventListener('scroll', handleCta, { passive: true });
+      handleCta();
+
+      async function loadLocale(lang) {
+        const dict = await fetch(`lang/${lang}.json`, { cache: 'no-store' }).then(r => r.json());
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key] != null) {
+            if (el.tagName === 'TITLE') {
+              document.title = dict[key];
+            } else {
+              el.textContent = dict[key];
+            }
+          }
+        });
+
+        document.querySelectorAll('[data-i18n-list]').forEach(ul => {
+          const key = ul.getAttribute('data-i18n-list');
+          const arr = dict[key];
+          if (Array.isArray(arr)) {
+            ul.innerHTML = arr.map(item => `<li>${item}</li>`).join('');
+          }
+        });
+
+        const specsEl = document.querySelector('[data-i18n-specs]');
+        const specsKey = specsEl ? specsEl.getAttribute('data-i18n-specs') : null;
+        const specs = specsKey ? dict[specsKey] : null;
+        if (Array.isArray(specs) && specsEl) {
+          specsEl.innerHTML = specs.map(s => `
+            <article class="spec-card">
+              <i class="fa-solid fa-${s.icon}"></i>
+              <h4>${s.title}</h4>
+              <p>${s.desc}</p>
+            </article>
+          `).join('');
+        }
+
+        document.documentElement.lang = lang;
+        document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+        const btn = document.getElementById('langBtn');
+        btn.textContent = (lang === 'ar') ? (dict['lang_btn'] || 'English') : (dict['lang_btn'] || 'العربية');
+        document.title = dict['sm.page.title'] || document.title;
+        localStorage.setItem('lang', lang);
+      }
+
+      (function init() {
+        const saved = localStorage.getItem('lang') || 'ar';
+        loadLocale(saved);
+        document.getElementById('langBtn').addEventListener('click', () => {
+          const next = (document.documentElement.lang === 'ar') ? 'en' : 'ar';
+          loadLocale(next);
+        });
+      })();
+
+      const ctaEl = document.querySelector('.sticky-cta');
+      function handleStickyCta() {
+        if (!ctaEl) return;
+        const y = window.scrollY;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        if (y > 400) ctaEl.classList.add('visible');
+        else ctaEl.classList.remove('visible');
+        if (max - y < 900) ctaEl.classList.add('move-up');
+        else ctaEl.classList.remove('move-up');
+      }
+      window.addEventListener('scroll', handleStickyCta, { passive: true });
+      handleStickyCta();
+    </script>
+  </body>
 </html>

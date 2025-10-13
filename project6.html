@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-key="ito.page.title">ITO – IT Operations Platform</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  </head>
+
+  <body>
+    <!-- Bottom navbar (نفس باقي الصفحات) -->
+    <nav class="bottom-navbar" aria-label="التنقل السفلي">
+      <a href="index.html#home" class="nav-icon" aria-label="الرئيسية"><i class="fa-solid fa-house"></i></a>
+      <a href="index.html#about" class="nav-icon" aria-label="عني"><i class="fa-solid fa-user"></i></a>
+      <a href="index.html#skills" class="nav-icon" aria-label="المهارات"><i class="fa-solid fa-brain"></i></a>
+      <a href="index.html#projects" class="nav-icon" aria-label="المشاريع"><i class="fa-solid fa-code"></i></a>
+    </nav>
+
+    <!-- زر اللغة + خلفية -->
+    <button class="lang-switch" id="langBtn" type="button">English</button>
+    <div id="particles-js" aria-hidden="true"></div>
+
+    <!-- Case Study -->
+    <section class="case-hero" data-aos="fade-up">
+      <div class="case-meta" role="list">
+        <span role="listitem" data-key="ito.case.meta.type">منصة مؤسسية</span>
+        <span role="listitem" data-key="ito.case.meta.duration">2024 – 2025</span>
+        <span role="listitem" data-key="ito.case.meta.stack">Laravel • Blade • MySQL • Queues</span>
+      </div>
+
+      <h2 class="case-title" data-key="ito.case.title">IT Origins </h2>
+      <p class="case-subtitle" data-key="ito.case.subtitle">بوابة موحّدة لطلبات الدعم وتتبّع الحالات ولوحات مؤشرات تشغيلية.</p>
+
+      <div class="case-grid">
+        <div class="case-col">
+          <h3 data-key="ito.frontend.title">الواجهة الأمامية</h3>
+          <ul class="case-list" data-key-list="ito.frontend.items">
+            <li>Blade/HTML/CSS/JS مع RTL ودعم الأجهزة المختلفة.</li>
+            <li>نماذج سهلة لإرسال الطلبات وتتبعها.</li>
+            <li>تنبيهات واجهة وStates واضحة.</li>
+          </ul>
+
+          <h3 data-key="ito.backend.title">الواجهة الخلفية والبنية</h3>
+          <ul class="case-list" data-key-list="ito.backend.items">
+            <li>تصنيف تذاكر، مستويات أولوية، وأتمتة سير العمل.</li>
+            <li>Queues/Jobs لمعالجة الإشعارات والتكاملات.</li>
+            <li>نمذجة MySQL محسّنة وتقارير.</li>
+          </ul>
+
+          <h3 data-key="ito.panel.title">لوحات المؤشرات</h3>
+          <ul class="case-list" data-key-list="ito.panel.items">
+            <li>مقاييس SLA وMTTR وعبء الفرق.</li>
+            <li>فلترة زمنيّة، تصدير بيانات، وWidgets.</li>
+            <li>صلاحيات للوصول حسب الدور.</li>
+          </ul>
+
+          <!-- Chips (يُبنى أيضًا من JSON إن حبيتي) -->
+          <ul class="chip-list" data-key-chips="ito.cta.tags">
+            <li>Laravel</li><li>Blade</li><li>MySQL</li>
+          </ul>
+
+          <a class="btn-neo btn-neo--primary" href="https://ito-ksa.com" target="_blank" rel="noopener" data-key="ito.cta.primary">زيارة المنصة</a>
+        </div>
+
+        <div class="case-col">
+          <figure class="device-frame">
+            <img src="images/ITO/ITO-main.png" alt="لقطة من منصة ITO" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Specs يُبنى من JSON -->
+    <section class="specs-grid" aria-label="الميزات الرئيسية" data-aos="fade-up" data-key-specs="ito.specs">
+      <!-- مؤقتًا كـfallback قبل ما تضيفين JSON -->
+      <article class="spec-card"><i class="fa-solid fa-ticket"></i><h4>التذاكر</h4><p>إنشاء وتتبع</p></article>
+      <article class="spec-card"><i class="fa-solid fa-sitemap"></i><h4>سير عمل</h4><p>أتمتة مراحِل</p></article>
+      <article class="spec-card"><i class="fa-solid fa-bell"></i><h4>تنبيهات</h4><p>Email/SMS/Web</p></article>
+      <article class="spec-card"><i class="fa-solid fa-chart-line"></i><h4>لوحات</h4><p>KPIs التشغيل</p></article>
+      <article class="spec-card"><i class="fa-solid fa-lock"></i><h4>صلاحيات</h4><p>حسب الدور</p></article>
+      <article class="spec-card"><i class="fa-solid fa-database"></i><h4>تكامل</h4><p>استيراد/تصدير</p></article>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Gallery -->
+    <section class="gallery-block" aria-label="معرض صور المشروع" data-aos="fade-up">
+      <div class="main-image-wrapper">
+        <div class="image-container">
+          <img id="mainImage" src="images/ITO/ITO-1.png" alt="صورة رئيسية" class="main-image" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="thumbnail-row" role="list">
+        <img src="images/ITO/ITO-1.png" class="thumbnail active" onclick="switchImage(this)" alt="ITO 1" loading="lazy" role="listitem">
+        <img src="images/ITO/ITO-2.png" class="thumbnail" onclick="switchImage(this)" alt="ITO 2" loading="lazy" role="listitem">
+        <img src="images/ITO/ITO-3.png" class="thumbnail" onclick="switchImage(this)" alt="ITO 3" loading="lazy" role="listitem">
+        <img src="images/ITO/ITO-4.png" class="thumbnail" onclick="switchImage(this)" alt="ITO 4" loading="lazy" role="listitem">
+      </div>
+    </section>
+
+    <div class="explore-wrapper" data-aos="zoom-in">
+      <a href="index.html#projects" class="explore-btn-glow">
+        <span data-key="ito.explore">استكشاف المزيد من المشاريع ←</span>
+      </a>
+    </div>
+
+        <script src="script.js"></script>
+    <!-- نفس سكربت الترجمة المستخدم في SMSF -->
+    <script>
+      AOS.init();
+
+      // gallery switch
+      function switchImage(el) {
+        document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+        el.classList.add('active');
+        document.getElementById('mainImage').src = el.src;
+      }
+
+      // i18n الخاص بهذه الصفحة (نفس منطق SMSF)
+      (function () {
+        window.__PAGE_I18N_LOCK__ = true;
+        const DEFAULT_LANG = 'ar';
+        let currentLang = null;
+
+        async function loadProjectLocale(lang) {
+          const file = (lang === 'ar') ? 'lang/ar.json' : 'lang/en.json';
+          let dict = {};
+          try {
+            const res = await fetch(file, { cache: 'no-store' });
+            dict = await res.json();
+          } catch (e) {
+            console.error('Failed to load locale file:', file, e);
+            return;
+          }
+
+          // نصوص
+          document.querySelectorAll('[data-key]').forEach(el => {
+            const key = el.getAttribute('data-key');
+            if (key in dict) el.textContent = dict[key];
+          });
+
+          // قوائم
+          document.querySelectorAll('[data-key-list]').forEach(ul => {
+            const key = ul.getAttribute('data-key-list');
+            if (Array.isArray(dict[key])) {
+              ul.innerHTML = dict[key].map(item => `<li>${item}</li>`).join('');
+            }
+          });
+
+          // بطاقات
+          const specsWrap = document.querySelector('[data-key-specs]');
+          if (specsWrap) {
+            const key = specsWrap.getAttribute('data-key-specs');
+            const arr = dict[key];
+            if (Array.isArray(arr)) {
+              specsWrap.innerHTML = arr.map(s => `
+                <article class="spec-card">
+                  <i class="fa-solid fa-${s.icon}"></i>
+                  <h4>${s.title}</h4>
+                  <p>${s.desc}</p>
+                </article>
+              `).join('');
+            }
+          }
+
+          // Chips
+          const chipList = document.querySelector('[data-key-chips]');
+          if (chipList) {
+            const key = chipList.getAttribute('data-key-chips');
+            const chips = dict[key];
+            if (Array.isArray(chips)) chipList.innerHTML = chips.map(t => `<li>${t}</li>`).join('');
+          }
+
+          // عنوان/اتجاه
+          if ('ito.page.title' in dict) document.title = dict['ito.page.title'];
+          document.documentElement.lang = lang;
+          document.documentElement.dir  = (lang === 'ar') ? 'rtl' : 'ltr';
+
+          // زر اللغة
+          const btn = document.getElementById('langBtn');
+          if (btn) btn.textContent = (lang === 'ar') ? 'English' : 'العربية';
+
+          localStorage.setItem('lang', lang);
+          currentLang = lang;
+        }
+
+        async function setLang(lang) {
+          if (lang === currentLang) return;
+          await loadProjectLocale(lang);
+        }
+
+        window.addEventListener('DOMContentLoaded', async () => {
+          const saved = localStorage.getItem('lang');
+          const start = (saved === 'ar' || saved === 'en') ? saved : DEFAULT_LANG;
+          await setLang(start);
+
+          const btn = document.getElementById('langBtn');
+          if (btn) {
+            btn.addEventListener('click', () => {
+              const next = (currentLang === 'ar') ? 'en' : 'ar';
+              setLang(next);
+            });
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

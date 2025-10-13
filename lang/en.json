@@ -1,0 +1,348 @@
+{
+  "meta_title": "Fatima | Portfolio",
+  "cv_btn": "Download CV",
+  "lang_btn": "العربية",
+  "hero_role": "Full-Stack Developer",
+  "hero_name": "Fatima Abdullah Al-Mhbani",
+  "hero_desc": "I don’t see code as a set of commands to memorize, but as a language of expression, creativity, and impact. I consider programming a way to transform ideas into real-world solutions that serve and simplify people’s lives. My passion stems from building useful, inspiring products with elegant, effective technology.",
+  "hero_contact": "Contact Me",
+  "hero_projects": "My Work",
+  "about_title": "Who I Am ?",
+  "about_paragraphs": [
+    "I’m a Web and Mobile Applications Developer with hands-on experience in over ten projects spanning government platforms, sports federations, and technical service solutions. I believe coding is not just about syntax, but a way to create meaningful impact through technology.",
+    "My key work includes the Saudi Mind Sports Federation (SFMS) platform, developed with the Laravel framework and a full-featured admin panel for tournament registration, team formation, and participant management. I also created the ITO platform, designed with a professional UI and smart workflow logic for managing technical service requests, approvals, and reports.",
+    "During my internship at ARMS Information Technology, I worked on real production projects, including the NEMO system for database optimization and advanced access control, as well as developing an integrated e-commerce platform connected to an online payment gateway.",
+    "I also specialize in UI/UX design and business analysis, and hold certifications in Artificial Intelligence and software analysis — combining analytical thinking with creativity in every project I build.",
+    "Feel free to explore my projects or start your next service with me."
+  ],  
+  "skills_title": "Skills",
+  "skills_desc": "A selection of technologies, languages, frameworks, and tools I’ve worked with",
+
+  "certs_title": "📚 My Learning Journey",
+  "certs_hint": "This is where the journey begins... select a certificate to explore its details.",
+
+  "cert1_tab": "AI Fundamentals – IBM",
+  "cert1_title": "AI Fundamentals with Capstone",
+  "cert1_desc": "An introductory course on AI fundamentals with a capstone project, delivered by IBM via SkillsBuild.",
+
+  "cert2_tab": "Laravel & PHP – Udemy",
+  "cert2_title": "Master Laravel 12 & PHP",
+  "cert2_desc": "An advanced Udemy course on web development with Laravel 12 and PHP, featuring 30.5 hours of hands-on training.",
+
+  "cert3_tab": "Security Fundamentals+",
+  "cert3_title": "Security Fundamentals+",
+  "cert3_desc": "An awareness session covering the essentials of cybersecurity, hosted by Taif University.",
+
+  "cert4_tab": "Data Analysis - STC",
+  "cert4_title": "Data Analysis – STC",
+  "cert4_desc": "An intensive training on data analysis with practical applications using Excel and Power BI at STC.",
+
+  "cert5_tab": "Hackathon Tamayoz",
+  "cert5_title": "Hackathon Tamayoz",
+  "cert5_desc": "A distinguished participation in the “Tamayoz” hackathon to enhance digital solutions and innovation skills.",
+
+  "cert6_tab": "KSU Hackathon",
+  "cert6_title": "King Saud University Hackathon",
+  "cert6_desc": "An active participation in a technical hackathon at KSU to craft innovative solutions for real-world challenges.",
+
+  "cert7_tab": "Microsoft Azure – Elevate",
+  "cert7_title": "Microsoft Azure Fundamentals – Women Empowerment in AI",
+  "cert7_desc": "A completion certificate from the ELEVATE initiative for Women Empowerment in AI, sponsored by UNESCO and Microsoft. Covers Azure management and governance fundamentals with a total of 26 training hours."
+,
+
+  "contact_title": "Contact Me",
+  "contact_desc": "I’m always open to new challenges and collaborations. Whether you have an idea or an opportunity, I’d love to hear from you.",
+  "contact_email": "Email",
+  "contact_whatsapp": "Say Hello 👋",
+  "footer_text": "© 2025 Fatima Al-Mhbani — All rights reserved",
+
+  "projects_title": "Latest Projects",
+  "proj_cta": "View Details",
+
+  "proj1_title": "Saudi Mind Sports Federation (SMSF)",
+  "proj1_desc": "A smart tournaments system for SMSF featuring automatic team formation and an admin dashboard.",
+
+  "proj2_title": "Top1sale",
+  "proj2_desc": "A full e-commerce platform with product management, live analytics, and payment gateways integration.",
+
+  "proj3_title": "Kids Media Platform",
+  "proj3_desc": "A family-friendly platform to browse kids’ content, view details, and interact with real-time parents’ reviews.",
+
+  "proj4_title": "EZ MOVE – Golf Cart Booking",
+  "proj4_desc": "A campus app to book golf carts, track trips live, and request emergency response — built with Flutter & Firebase.",
+
+  "proj5_title": "Skill Master – Coding Learning Platform",
+  "proj5_desc": "An interactive platform to browse coding courses, filter by language, pick start dates, and send inquiries — built with HTML, CSS & JavaScript.",
+
+  "proj6_title": "IT Origins ",
+  "proj6_desc": "Designed the company's brand identity (logo, colors, typography), developed a responsive corporate website using Laravel & Blade, and deployed it on live hosting ensuring performance and security.",
+"proj6_details": "View Details",
+  "proj6_visit": "🌐 Visit Site"
+,
+  "smsf.page.title": "Saudi Mind Sports Federation (SMSF)",
+
+  "smsf.case.meta.type": "Government project",
+  "smsf.case.meta.duration": "Apr – Jul 2025",
+  "smsf.case.meta.stack": "Laravel 11 • Filament • MySQL",
+
+  "smsf.case.title": "Saudi Mind Sports Federation (SMSF)",
+  "smsf.case.subtitle": "Smart tournaments platform with full Front/Back development + Admin panel.",
+
+  "smsf.frontend.title": "Frontend",
+  "smsf.frontend.items": [
+    "Responsive RTL design using Blade and HTML/CSS/JS.",
+    "UX tailored for Saudi users.",
+    "Accessibility and consistent layout across devices."
+  ],
+
+  "smsf.backend.title": "Backend & Architecture",
+  "smsf.backend.items": [
+    "Custom validation (age, duplicates, terms) + automatic team formation.",
+    "QR + Time Slots + Laravel Queues for background tasks.",
+    "Scalable database design (60K+ users)."
+  ],
+
+  "smsf.panel.title": "Admin Panel (Filament)",
+  "smsf.panel.items": [
+    "Roles & permissions, participants and status management.",
+    "Time slots scheduling, news & banners, tournament requests.",
+    "Automated notifications."
+  ],
+
+  "smsf.specs": [
+    { "icon": "shield", "title": "Advanced Checks", "desc": "Age/Duplicate/Terms" },
+    { "icon": "qrcode", "title": "QR Codes", "desc": "Fast generation & verification" },
+    { "icon": "people-group", "title": "Team Builder", "desc": "Automatic 2v2" },
+    { "icon": "clock", "title": "Time Slots", "desc": "Scheduling" },
+    { "icon": "envelope-circle-check", "title": "Emails", "desc": "Bulk sending" },
+    { "icon": "database", "title": "MySQL", "desc": "Scalable" }
+  ],
+
+  "smsf.cta.tags": ["Laravel 11", "Filament", "Blade", "MySQL", "Queues", "QR"],
+  "smsf.cta.primary": "Visit platform",
+  "smsf.cta.secondary": "Back to projects"
+,
+
+
+
+  "top1.page.title": "Fatima | TOP1sale",
+  "top1.meta.org": "Practical Training – ARMS",
+  "top1.meta.duration": "Jun – Jul 2025",
+  "top1.meta.stack": "Frontend • Admin Panel",
+
+  "top1.title.prefix": "E-commerce Platform",
+  "top1.subtitle": "Turned a Figma design into an interactive UI with CRUD inside the admin panel.",
+
+  "top1.roles.title": "Role & Responsibilities",
+  "top1.roles.items": [
+    "Implemented a responsive front-end from the Figma design.",
+    "Added dynamic UI components inside the admin panel.",
+    "Verified product CRUD (create / update / delete)."
+  ],
+
+  "top1.testing.title": "Testing & Verification",
+  "top1.testing.items": [
+    "Built test cases to validate buttons and forms behavior.",
+    "Ensured visual parity with the design.",
+    "Reviewed usability across devices."
+  ],
+
+  "top1.panel.title": "Admin Panel Content",
+  "top1.panel.items": [
+    "Products, Orders, Invoices management.",
+    "Tables, forms, and UI notifications.",
+    "Workflow improvements for store operator."
+  ],
+
+  "top1.specs": [
+    { "icon": "mobile-screen", "title": "Responsive", "desc": "Fully adaptive" },
+    { "icon": "diagram-project", "title": "Figma → Code", "desc": "Pixel-accurate" },
+    { "icon": "box", "title": "Products CRUD", "desc": "Create/Update/Delete" },
+    { "icon": "receipt", "title": "Orders & Invoices", "desc": "View & manage" },
+    { "icon": "vial-circle-check", "title": "Test Cases", "desc": "Functional checks" },
+    { "icon": "gauge-high", "title": "UX Flow", "desc": "Smooth experience" }
+  ],
+
+  "top1.cta.tags": ["HTML", "CSS", "JavaScript", "Laravel", "MySQL"],
+  "top1.cta.primary": "View Demo",
+  "top1.cta.secondary": "Back to Projects",
+  "top1.explore": "Explore more projects →"
+,
+  "kids.page.title": "Fatima | Kids Media Platform",
+  "kids.meta.type": "Personal Project",
+  "kids.meta.duration": "Nov 25 – Dec 2, 2024",
+  "kids.meta.stack": "Ajax • Ratings • Live Comments",
+  "kids.title": "Kids Media Platform",
+  "kids.subtitle": "A safe kids-friendly platform with parental ratings and live comments.",
+
+  "kids.idea.title": "Concept & Features",
+  "kids.idea.items": [
+    "Browse movies and series with story, characters, and age group.",
+    "Parental ratings (Like / Dislike) after login.",
+    "Instant comments without page reload using Ajax."
+  ],
+
+  "kids.ui.title": "Interface & UX",
+  "kids.ui.items": [
+    "Responsive layout for mobile and desktop.",
+    "Clean cards and intuitive navigation with icons.",
+    "Accessibility enhancements: alt text and color contrast."
+  ],
+
+  "kids.tech.title": "Technologies Used",
+  "kids.tech.items": [
+    "HTML5, CSS, JavaScript, PHP.",
+    "MySQL for storing titles, comments, and ratings.",
+    "Ajax for instant like/comment operations."
+  ],
+
+  "kids.tech.chips": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "Ajax"],
+
+  "kids.specs": [
+    { "icon": "children", "title": "Safe Content", "desc": "Age-appropriate" },
+    { "icon": "thumbs-up", "title": "Parental Ratings", "desc": "Like / Dislike" },
+    { "icon": "comments", "title": "Ajax Comments", "desc": "Live updates" },
+    { "icon": "layer-group", "title": "Detailed Pages", "desc": "Story + Characters" },
+    { "icon": "mobile-screen", "title": "Responsive", "desc": "Smooth experience" },
+    { "icon": "database", "title": "MySQL", "desc": "Structured data" }
+  ],
+
+  "kids.demo": "View Demo",
+  "kids.back": "Back to Projects",
+  "kids.explore": "Explore more projects →"
+,
+  "ez.page.title": "Fatima | EZ MOVE",
+  "ez.meta.type": "Graduation Project",
+  "ez.meta.duration": "Sep 2024 – Dec 2024",
+  "ez.meta.stack": "Flutter • Dart • Firebase",
+
+  "ez.title": "EZ MOVE – Smart Golf-Cart Booking App",
+  "ez.subtitle": "A smart campus mobility solution at KSU: on-demand cart booking, live tracking, and emergency alerts.",
+
+  "ez.features.title": "Main Features",
+  "ez.features.items": [
+    "<strong>Live tracking:</strong> see the cart on the map until it arrives.",
+    "<strong>Instant booking:</strong> confirm requests and manage reservations easily.",
+    "<strong>Emergency rides:</strong> one-tap urgent request."
+  ],
+
+  "ez.ux.title": "User Experience",
+  "ez.ux.items": [
+    "Bilingual UI (AR/EN) via user profile settings.",
+    "Course schedule integration to align booking times.",
+    "Responsive, smooth UI across devices."
+  ],
+
+  "ez.tech.title": "Tech Stack",
+  "ez.tech.items": [
+    "Flutter + Dart for mobile UI.",
+    "Firebase for auth, database, and realtime.",
+    "Maps + in-app notifications."
+  ],
+
+  "ez.specs": [
+    { "icon": "location-crosshairs", "title": "Live Tracking", "desc": "Realtime map" },
+    { "icon": "bell", "title": "Alerts", "desc": "Push notifications" },
+    { "icon": "route", "title": "Trip Management", "desc": "Bookings & scheduling" },
+    { "icon": "screwdriver-wrench", "title": "Scalability", "desc": "Realtime DB" },
+    { "icon": "language", "title": "Bilingual", "desc": "AR / EN" },
+    { "icon": "user-gear", "title": "User Profile", "desc": "Personal settings" }
+  ],
+
+  "ez.cta.tags": ["Flutter", "Dart", "Firebase", "Realtime"],
+  "ez.cta.demo": "View Demo",
+  "ez.cta.back": "Back to Projects",
+  "ez.explore": "Explore more projects →",
+
+  "sm.page.title": "Fatima | Skill Master",
+  "sm.meta.type": "Personal Project",
+  "sm.meta.duration": "July 2024 – 1 week",
+  "sm.meta.stack": "Frontend • JavaScript",
+
+  "sm.title": "Skill Master – Programming Learning Platform",
+  "sm.subtitle": "An interactive platform that helps beginners choose their programming path with ease.",
+
+  "sm.features.title": "Key Features",
+  "sm.features.items": [
+    "Well-organized course catalog with language filters.",
+    "Simple sign-up form with name and phone only.",
+    "Choose a start date and get notified to join."
+  ],
+
+  "sm.ux.title": "User Experience",
+  "sm.ux.items": [
+    "Clean responsive design for all devices.",
+    "Services section that explains guidance/support.",
+    "FAQ section clarifying enrollment and learning."
+  ],
+
+  "sm.tech.title": "Tech Stack",
+  "sm.tech.items": [
+    "HTML, CSS, and vanilla JavaScript for the frontend.",
+    "Direct DOM control and interactions without external libs."
+  ],
+
+  "sm.specs": [
+    { "icon": "graduation-cap", "title": "Courses", "desc": "Multiple languages" },
+    { "icon": "filter", "title": "Filtering", "desc": "By language" },
+    { "icon": "calendar-days", "title": "Date Picker", "desc": "Flexible start" },
+    { "icon": "user-plus", "title": "Quick Sign-up", "desc": "One step" },
+    { "icon": "circle-question", "title": "FAQ", "desc": "Common questions" },
+    { "icon": "laptop-code", "title": "Responsive UI", "desc": "HTML / JS" }
+  ],
+
+  "sm.cta.tags": ["#HTML", "#CSS", "#JavaScript"],
+  "sm.cta.demo": "View Demo",
+  "sm.cta.back": "Back to Projects",
+
+  "sm.explore": "Explore more projects →"
+,
+  "proj_cta_details": "Project details",
+  "proj_cta_visit":   "Visit site"
+,
+  "ito.page.title": "Fatima | ITO",
+
+  "ito.case.meta.type": "Freelance – Web & Brand Developer",
+  "ito.case.meta.duration": "Aug 2025",
+  "ito.case.meta.stack": "Laravel • Blade • Responsive • Branding",
+
+  "ito.case.title": "ITO Origins ",
+  "ito.case.subtitle": "Designed the brand identity (logo/colors/typography), built a fully responsive corporate website with Laravel & Blade, and deployed it to live hosting ensuring performance and security.",
+
+  "ito.frontend.title": "Frontend",
+  "ito.frontend.items": [
+    "100% mobile-compatible responsive corporate site.",
+    "Applied brand identity (colors/typography) with clean UI.",
+    "Improved accessibility and browsing experience."
+  ],
+
+  "ito.backend.title": "Backend & Go-Live",
+  "ito.backend.items": [
+    "Laravel & Blade with clean, maintainable templates.",
+    "Production environment configuration and deployment.",
+    "Baseline performance and security hardening."
+  ],
+
+  "ito.panel.title": "Brand & Launch",
+  "ito.panel.items": [
+    "Company brand identity (logo, colors, typography).",
+    "Lightweight style guide for colors and fonts.",
+    "Live hosting deployment with initial monitoring."
+  ],
+
+  "ito.cta.tags": ["Laravel", "Blade", "Branding", "Responsive", "Deployment"],
+  "ito.cta.primary": "Visit Platform",
+
+  "ito.explore": "Explore more projects →",
+
+  "ito.specs": [
+    { "icon": "paintbrush",     "title": "Branding",          "desc": "Logo / Colors / Type" },
+    { "icon": "mobile-screen",  "title": "100% Responsive",   "desc": "Perfect on mobile" },
+    { "icon": "code",           "title": "Laravel & Blade",   "desc": "Clean templates" },
+    { "icon": "server",         "title": "Live Deployment",   "desc": "Prod configuration" },
+    { "icon": "shield-halved",  "title": "Perf & Security",   "desc": "Baseline hardening" },
+    { "icon": "gauge-high",     "title": "Operational Ready", "desc": "Stable & fast" }
+  ]
+}
+
+
